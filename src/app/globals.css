@@ -38,13 +38,13 @@
     @apply inline-flex min-h-11 items-center justify-center rounded-pill px-6 py-3 text-[15px] font-medium transition-colors;
   }
   .btn-dark {
-    @apply bg-ink text-inverse-ink hover:bg-brand;
+    @apply bg-ink text-bg hover:bg-brand;
   }
   .btn-accent {
     @apply bg-accent text-accent-ink font-semibold hover:brightness-95;
   }
   .btn-outline {
-    @apply border border-ink bg-transparent text-ink hover:bg-ink hover:text-inverse-ink;
+    @apply border border-ink bg-transparent text-ink hover:bg-ink hover:text-bg;
   }
   .link-cta {
     @apply border-b border-ink pb-0.5 font-medium text-ink transition-colors hover:border-brand hover:text-brand;
@@ -102,4 +102,183 @@
 }
 .village[data-lit="true"] .v-window {
   fill: var(--color-glow);
+}
+
+/* ---------- Ambient backgrounds (kept faint on purpose) --------------------- */
+.bg-ambient {
+  position: relative;
+  isolation: isolate;
+}
+.bg-ambient::before,
+.bg-ambient::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  filter: blur(70px);
+  pointer-events: none;
+}
+.bg-ambient::before {
+  width: min(46vw, 560px);
+  aspect-ratio: 1;
+  top: -8%;
+  right: -10%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--color-accent) 30%, transparent), transparent 70%);
+  animation: drift 18s ease-in-out infinite alternate;
+}
+.bg-ambient::after {
+  width: min(38vw, 440px);
+  aspect-ratio: 1;
+  bottom: -10%;
+  left: -8%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--color-glow) 24%, transparent), transparent 70%);
+  animation: drift 22s ease-in-out infinite alternate-reverse;
+}
+@keyframes drift {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(-40px, 30px, 0) scale(1.12); }
+}
+/* Faint dot grid, fading out toward the edges. */
+.bg-dots {
+  background-image: radial-gradient(color-mix(in srgb, var(--color-ink) 12%, transparent) 1px, transparent 1.2px);
+  background-size: 24px 24px;
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 30%, transparent 75%);
+  mask-image: radial-gradient(ellipse at center, #000 30%, transparent 75%);
+}
+.bg-fireflies {
+  position: relative;
+  overflow: hidden;
+}
+.bg-fireflies > i {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-glow);
+  box-shadow: 0 0 14px 4px color-mix(in srgb, var(--color-glow) 60%, transparent);
+  opacity: 0;
+  animation: firefly 9s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes firefly {
+  0%, 100% { opacity: 0; transform: translate(0, 0); }
+  30% { opacity: 0.8; }
+  60% { opacity: 0.4; transform: translate(24px, -36px); }
+}
+
+/* ---------- Load & scroll-reveal animation --------------------------------- */
+/* Only hide when JS is running, so content is never invisible without it. */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+  transition:
+    opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--rd, 0ms);
+}
+.js [data-reveal="fade"] { transform: none; }
+.js [data-reveal="left"] { transform: translate3d(-32px, 0, 0); }
+.js [data-reveal="right"] { transform: translate3d(32px, 0, 0); }
+.js [data-reveal="zoom"] { transform: scale(0.94); }
+.js [data-reveal].is-in {
+  opacity: 1;
+  transform: none;
+}
+@keyframes hero-in {
+  from { opacity: 0; transform: translate3d(0, 24px, 0); }
+  to { opacity: 1; transform: none; }
+}
+.hero-in {
+  animation: hero-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: var(--rd, 0ms);
+}
+.hover-lift {
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s;
+}
+.hover-lift:hover {
+  transform: translateY(-4px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal] { opacity: 1; transform: none; transition: none; }
+  .hero-in, .bg-ambient::before, .bg-ambient::after, .bg-fireflies > i { animation: none !important; }
+  
+}
+
+
+/* ---------- Carousels ---------- */
+.car-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+}
+.car-track::-webkit-scrollbar { display: none; }
+.car-track > * { scroll-snap-align: center; flex: none; }
+/* Coverflow: --f is 0 at the centre and grows to 1 for far slides. */
+.coverflow > * {
+  transform: scale(calc(1 - var(--f, 1) * 0.16));
+  opacity: calc(1 - var(--f, 1) * 0.55);
+  filter: saturate(calc(1 - var(--f, 1) * 0.5));
+  transition: transform 0.25s ease-out, opacity 0.25s ease-out;
+}
+
+/* ---------- Lantern night mode ----------------------------------------------
+ * Off: the page falls into dusk and only a pool of lantern light, which follows
+ * the pointer, stays bright. On: that light floods outward from the switch. */
+@property --r {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0px;
+}
+.night-veil {
+  --lx: 50vw;
+  --ly: 40vh;
+  --r: 0px;
+  position: fixed;
+  inset: 0;
+  z-index: 35;
+  pointer-events: none;
+  background: radial-gradient(circle at var(--lx) var(--ly), transparent calc(var(--r) * 0.5), rgb(5 8 18 / 0.5) var(--r), rgb(5 8 18 / 0.93) calc(var(--r) * 2));
+  transition: --r 1.3s cubic-bezier(0.3, 0.7, 0.2, 1), opacity 0.5s;
+}
+.night-veil::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at var(--lx) var(--ly), rgb(255 190 80 / 0.26), rgb(246 168 28 / 0.08) calc(var(--r) * 0.9), transparent calc(var(--r) * 1.4));
+  mix-blend-mode: screen;
+}
+.night-veil[data-state="off"] {
+  --r: clamp(130px, 22vmax, 260px);
+  opacity: 1;
+}
+.night-veil[data-state="on"] {
+  --r: 170vmax;
+  opacity: 0;
+  transition: --r 1.3s cubic-bezier(0.3, 0.7, 0.2, 1), opacity 0.4s ease 1s;
+}
+.night-hint {
+  position: fixed;
+  left: 50%;
+  bottom: 1.25rem;
+  z-index: 36;
+  translate: -50% 0;
+  pointer-events: none;
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  font-size: 13px;
+  color: #ffd57a;
+  background: rgb(5 8 18 / 0.8);
+  border: 1px solid rgb(255 213 122 / 0.3);
+  animation: hint-in 0.6s ease 0.8s both;
+}
+@keyframes hint-in {
+  from { opacity: 0; translate: -50% 10px; }
+  to { opacity: 1; translate: -50% 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .night-veil, .night-veil[data-state="on"] { transition: none; }
+  .night-hint { animation: none; }
 }

@@ -3,7 +3,7 @@ import { founder } from "@/content/site";
 
 export function Founder() {
   return (
-    <section className="container-page grid items-center gap-10 pb-[clamp(4.5rem,11vw,8rem)] lg:grid-cols-2 lg:gap-14">
+    <section data-reveal className="container-page grid items-center gap-10 pb-[clamp(4.5rem,11vw,8rem)] lg:grid-cols-2 lg:gap-14">
       <Img name={founder.image} alt={founder.imageAlt} sizes="(min-width: 1024px) 570px, calc(100vw - 40px)" className="aspect-[4/3] w-full rounded-2xl object-cover" />
       <div>
         <p className="eyebrow">{founder.eyebrow}</p>

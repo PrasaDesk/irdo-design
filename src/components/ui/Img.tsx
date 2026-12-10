@@ -12,6 +12,7 @@ type Props = {
   /** Set false for object-contain images: the blur would show in the letterbox. */
   blur?: boolean;
   className?: string;
+  draggable?: boolean;
 };
 
 /**
@@ -19,7 +20,7 @@ type Props = {
  * intrinsic width/height (no layout shift), a blurred placeholder, a responsive
  * srcset of pre-built WebP files and native lazy loading (except `priority`).
  */
-export function Img({ name, alt, sizes, priority = false, blur = true, className }: Props) {
+export function Img({ name, alt, sizes, priority = false, blur = true, className, draggable }: Props) {
   const { width, height, blur: blurDataURL } = getImage(name);
   return (
     <Image
@@ -33,6 +34,7 @@ export function Img({ name, alt, sizes, priority = false, blur = true, className
       priority={priority}
       decoding="async"
       className={className}
+      draggable={draggable}
     />
   );
 }

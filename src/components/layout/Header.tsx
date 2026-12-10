@@ -2,6 +2,8 @@
 
 import { useState } from "react";
 import { Img } from "@/components/ui/Img";
+import { BulbIcon } from "@/components/ui/BulbIcon";
+import { useLantern } from "@/components/ui/LanternMode";
 import { nav, site } from "@/content/site";
 
 export function Header() {
@@ -9,7 +11,7 @@ export function Header() {
   const close = () => setOpen(false);
 
   return (
-    <header className="bg-bg/90 sticky top-0 z-40 backdrop-blur">
+    <header className="bg-bg/85 sticky top-0 z-40 backdrop-blur-md">
       <div className="container-page flex items-center justify-between gap-6 py-4">
         <a href="#top" className="flex items-center gap-3" onClick={close}>
           <Img name="brand-irdo-seal" alt="IRDO seal" sizes="40px" className="size-10 object-contain" />
@@ -25,11 +27,14 @@ export function Header() {
           <a href="#contact" className="text-muted hover:text-ink text-[15px] transition-colors">
             Contact
           </a>
+          <LanternButton />
           <a href="#lanterns" className="btn btn-dark">
             Buy a lantern
           </a>
         </nav>
 
+        <div className="flex items-center gap-2 lg:hidden">
+        <LanternButton />
         <button
           type="button"
           className="border-line-strong inline-flex size-11 items-center justify-center rounded-pill border lg:hidden"
@@ -42,6 +47,7 @@ export function Header() {
             {open ? <path d="M4 4l12 12M16 4L4 16" /> : <path d="M3 6h14M3 10h14M3 14h14" />}
           </svg>
         </button>
+        </div>
       </div>
 
       <div id="mobile-menu" hidden={!open} className="border-line border-t lg:hidden">
@@ -57,5 +63,21 @@ export function Header() {
         </nav>
       </div>
     </header>
+  );
+}
+
+function LanternButton() {
+  const { lit, toggle } = useLantern();
+  return (
+    <button
+      type="button"
+      aria-pressed={lit}
+      aria-label={lit ? "Switch the lantern light off" : "Switch the lantern light on"}
+      title={lit ? "Lantern light on" : "Lantern light off"}
+      onClick={(e) => toggle(e.currentTarget)}
+      className="border-line-strong text-ink hover:border-ink inline-flex size-11 items-center justify-center rounded-pill border transition-colors"
+    >
+      <BulbIcon lit={lit} className="size-6" />
+    </button>
   );
 }

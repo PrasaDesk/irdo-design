@@ -2,7 +2,7 @@ import { steps, uses } from "@/content/site";
 
 export function Process() {
   return (
-    <section aria-label="How it works" className="container-page pb-[clamp(4.5rem,11vw,8rem)]">
+    <section data-reveal aria-label="How it works" className="container-page pb-[clamp(4.5rem,11vw,8rem)]">
       <ol className="border-line border-b">
         {steps.map((s) => (
           <li key={s.n} className="border-line grid gap-x-12 gap-y-2 border-t py-8 md:grid-cols-[56px_160px_1fr] md:items-baseline">

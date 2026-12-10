@@ -2,7 +2,7 @@ import { partners } from "@/content/site";
 
 export function Partners() {
   return (
-    <section aria-label="Partners and credentials" className="container-page defer-render pb-[clamp(4.5rem,11vw,8rem)]">
+    <section data-reveal aria-label="Partners and credentials" className="container-page defer-render pb-[clamp(4.5rem,11vw,8rem)]">
       <div className="border-line grid gap-x-[72px] gap-y-8 border-t pt-12 lg:grid-cols-[1fr_1.2fr]">
         <div>
           <h2 className="text-subtle mb-5 text-sm font-semibold tracking-[0.1em] uppercase">Supported by</h2>

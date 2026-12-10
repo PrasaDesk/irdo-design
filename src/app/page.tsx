@@ -1,3 +1,4 @@
+import { RevealOnScroll } from "@/components/ui/RevealOnScroll";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { Contact } from "@/components/sections/Contact";
@@ -83,6 +84,7 @@ export default function HomePage() {
         <Contact />
       </main>
       <Footer />
+      <RevealOnScroll />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </>
   );

@@ -1,0 +1,105 @@
+@import "tailwindcss";
+@import "../styles/theme.css";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--role-color-bg);
+    color: var(--role-color-ink);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-[1200px] px-5 sm:px-8;
+  }
+  .eyebrow {
+    @apply text-sm font-semibold tracking-[0.1em] text-brand uppercase;
+  }
+  .h-display {
+    @apply font-display font-medium tracking-tight;
+  }
+  .btn {
+    @apply inline-flex min-h-11 items-center justify-center rounded-pill px-6 py-3 text-[15px] font-medium transition-colors;
+  }
+  .btn-dark {
+    @apply bg-ink text-inverse-ink hover:bg-brand;
+  }
+  .btn-accent {
+    @apply bg-accent text-accent-ink font-semibold hover:brightness-95;
+  }
+  .btn-outline {
+    @apply border border-ink bg-transparent text-ink hover:bg-ink hover:text-inverse-ink;
+  }
+  .link-cta {
+    @apply border-b border-ink pb-0.5 font-medium text-ink transition-colors hover:border-brand hover:text-brand;
+  }
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+.animate-twinkle {
+  animation: twinkle 3s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-twinkle {
+    animation: none;
+  }
+}
+
+/* Offscreen sections skip layout/paint until near the viewport. */
+.defer-render {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 800px;
+}
+
+/* "One switch changes an evening" illustration: states driven by data-lit. */
+.village {
+  --village-sky-off: #070b14;
+  --village-sky-on: #16213a;
+  --village-win-off: #2b3a63;
+}
+.village .v-sky {
+  fill: var(--village-sky-off);
+  transition: fill 0.6s;
+}
+.village .v-glow {
+  fill: var(--color-accent);
+  fill-opacity: 0;
+  transition: fill-opacity 0.6s;
+}
+.village .v-window {
+  fill: var(--village-win-off);
+  transition: fill 0.6s;
+}
+.village[data-lit="true"] .v-sky {
+  fill: var(--village-sky-on);
+}
+.village[data-lit="true"] .v-glow {
+  fill-opacity: 0.28;
+}
+.village[data-lit="true"] .v-window {
+  fill: var(--color-glow);
+}

@@ -1,0 +1,94 @@
+/*
+ * IRDO design tokens — the ONLY place colours, fonts and radii are defined.
+ *
+ * Change a value here (or override it under [data-theme="..."]) and the whole
+ * site re-themes. Components never use raw hex values; they use utilities such
+ * as `bg-surface`, `text-ink`, `text-brand`, `bg-accent` generated from these.
+ */
+
+/* 1. Raw palette: swap these to re-brand ------------------------------------ */
+:root {
+  --palette-cream: #fbfaf7;
+  --palette-sand: #f3efe4;
+  --palette-line: #e4dfd3;
+  --palette-line-strong: #cfc8b6;
+  --palette-charcoal: #141414;
+  --palette-graphite: #3a3a3a;
+  --palette-slate: #5e5e5e;
+  --palette-ash: #6b6b6b;
+  --palette-fog: #b5b5b5;
+  --palette-night: #0b1220;
+  --palette-night-soft: #b8c0d4;
+  --palette-lantern: #f6a81c;
+  --palette-lantern-light: #ffd57a;
+  --palette-amber-dark: #8a5200;
+  --palette-white: #ffffff;
+}
+
+/* 2. Semantic roles: what components consume -------------------------------- */
+:root {
+  --role-color-bg: var(--palette-cream);
+  --role-color-surface: var(--palette-white);
+  --role-color-surface-alt: var(--palette-sand);
+  --role-color-line: var(--palette-line);
+  --role-color-line-strong: var(--palette-line-strong);
+  --role-color-ink: var(--palette-charcoal);
+  --role-color-ink-soft: var(--palette-graphite);
+  --role-color-muted: var(--palette-slate);
+  --role-color-subtle: var(--palette-ash);
+  --role-color-brand: var(--palette-amber-dark); /* eyebrows, hover, numbers */
+  --role-color-accent: var(--palette-lantern); /* primary call-to-action fill */
+  --role-color-accent-ink: var(--palette-charcoal);
+  --role-color-glow: var(--palette-lantern-light);
+  --role-color-inverse-bg: var(--palette-charcoal);
+  --role-color-inverse-ink: var(--palette-white);
+  --role-color-inverse-muted: var(--palette-fog);
+  --role-color-night: var(--palette-night);
+  --role-color-night-ink: var(--palette-night-soft);
+
+  --role-radius-card: 0.75rem;
+  --role-radius-panel: 1.25rem;
+  --role-radius-pill: 999px;
+}
+
+/* 3. Optional alternate themes: add more blocks like this ------------------- */
+[data-theme="forest"] {
+  --palette-lantern: #7ed6a5;
+  --palette-amber-dark: #1f6b4a;
+}
+[data-theme="ocean"] {
+  --palette-lantern: #6ec1ff;
+  --palette-amber-dark: #1a5f94;
+}
+
+/* 4. Tailwind v4: expose the tokens as utilities ---------------------------- */
+@theme inline {
+  --color-bg: var(--role-color-bg);
+  --color-surface: var(--role-color-surface);
+  --color-surface-alt: var(--role-color-surface-alt);
+  --color-line: var(--role-color-line);
+  --color-line-strong: var(--role-color-line-strong);
+  --color-ink: var(--role-color-ink);
+  --color-ink-soft: var(--role-color-ink-soft);
+  --color-muted: var(--role-color-muted);
+  --color-subtle: var(--role-color-subtle);
+  --color-brand: var(--role-color-brand);
+  --color-accent: var(--role-color-accent);
+  --color-accent-ink: var(--role-color-accent-ink);
+  --color-glow: var(--role-color-glow);
+  --color-inverse-bg: var(--role-color-inverse-bg);
+  --color-inverse-ink: var(--role-color-inverse-ink);
+  --color-inverse-muted: var(--role-color-inverse-muted);
+  --color-night: var(--role-color-night);
+  --color-night-ink: var(--role-color-night-ink);
+
+  --radius-card: var(--role-radius-card);
+  --radius-panel: var(--role-radius-panel);
+  --radius-pill: var(--role-radius-pill);
+
+  --font-sans: var(--font-inter), var(--font-devanagari), system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), var(--font-devanagari), system-ui,
+    sans-serif;
+
+  --breakpoint-xs: 30rem;
+}

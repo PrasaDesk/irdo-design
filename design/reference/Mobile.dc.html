@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>IRDO homepage on a phone</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#141414}a:hover{color:#8A5200}
+.nl{color:#5E5E5E;text-decoration:none;font-size:15px}.nl:hover{color:#141414}
+.btn{text-decoration:none;display:inline-block;transition:background .2s,color .2s}.btn:hover{background:#8A5200!important;color:#FFFFFF!important}
+.cl{color:#141414;font-weight:500;text-decoration:none;border-bottom:1px solid #141414;padding-bottom:2px}.cl:hover{color:#8A5200;border-color:#8A5200}
+.vr{text-decoration:none;color:#141414}.vr:hover{color:#8A5200}
+.tr{transition:fill .6s,fill-opacity .6s}
+@keyframes pls{0%,100%{opacity:.5}50%{opacity:1}}
+@keyframes twk{0%,100%{opacity:.2}50%{opacity:1}}
+.pl{animation:pls 4s ease-in-out infinite}.tw{animation:twk 3s ease-in-out infinite}
+@media (max-width:720px){.nl{display:none}}
+@media (prefers-reduced-motion:reduce){.pl,.tw{animation:none}}
+</style>
+</helmet>
+<div style="width:390px">
+<dc-import name="Main" hint-size="390px,16000px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":16000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

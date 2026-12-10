@@ -40,10 +40,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: site.title, description: site.description, images: [ogImage] },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   icons: {
-    icon: [
-      { url: `${basePath}/icon.svg`, type: "image/svg+xml" },
-      { url: `${basePath}/favicon.png`, type: "image/png" },
-    ],
+    icon: [{ url: `${basePath}/favicon.png`, type: "image/png" }],
     shortcut: `${basePath}/favicon.png`,
     apple: `${basePath}/favicon.png`,
   },

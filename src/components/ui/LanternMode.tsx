@@ -4,16 +4,16 @@ import { createContext, useCallback, useContext, useEffect, useRef, useState } f
 import { KeroseneLamp } from "@/components/ui/KeroseneLamp";
 
 type Ctx = { lit: boolean; toggle: (origin?: HTMLElement | null) => void };
-const LanternCtx = createContext<Ctx>({ lit: true, toggle: () => {} });
+const LanternCtx = createContext<Ctx>({ lit: false, toggle: () => {} });
 export const useLantern = () => useContext(LanternCtx);
 
 /**
- * Site-wide lantern switch. Off: a dark veil covers the page with a pool of
+ * Site-wide lantern switch. The site opens in kerosene-lamp dusk. Off: a dark veil covers the page with a pool of
  * lantern light that glides after the pointer (finger on touch). On: the light
  * expands outward from the pressed button until the whole page is lit again.
  */
 export function LanternMode({ children }: { children: React.ReactNode }) {
-  const [lit, setLit] = useState(true);
+  const [lit, setLit] = useState(false);
   const veil = useRef<HTMLDivElement>(null);
   const target = useRef({ x: 0, y: 0 });
   const pos = useRef({ x: 0, y: 0 });
@@ -36,6 +36,10 @@ export function LanternMode({ children }: { children: React.ReactNode }) {
   // While dark, the light eases toward the pointer.
   useEffect(() => {
     if (lit) return;
+    if (target.current.x === 0 && target.current.y === 0) {
+      target.current = { x: innerWidth / 2, y: innerHeight * 0.4 };
+      pos.current = { ...target.current };
+    }
     let raf = 0;
     const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const move = (e: PointerEvent) => (target.current = { x: e.clientX, y: e.clientY });

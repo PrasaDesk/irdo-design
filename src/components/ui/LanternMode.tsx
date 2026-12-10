@@ -1,6 +1,7 @@
 "use client";
 
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
+import { KeroseneLamp } from "@/components/ui/KeroseneLamp";
 
 type Ctx = { lit: boolean; toggle: (origin?: HTMLElement | null) => void };
 const LanternCtx = createContext<Ctx>({ lit: true, toggle: () => {} });
@@ -57,6 +58,7 @@ export function LanternMode({ children }: { children: React.ReactNode }) {
     <LanternCtx value={{ lit, toggle }}>
       {children}
       <div ref={veil} className="night-veil" data-state={lit ? "on" : "off"} aria-hidden="true" />
+      <KeroseneLamp lit={lit} />
       {lit ? null : <p className="night-hint" aria-hidden="true">Move your light around · tap the lantern to switch on</p>}
     </LanternCtx>
   );

@@ -240,15 +240,16 @@
   inset: 0;
   z-index: 35;
   pointer-events: none;
-  background: radial-gradient(circle at var(--lx) var(--ly), transparent calc(var(--r) * 0.5), rgb(5 8 18 / 0.5) var(--r), rgb(5 8 18 / 0.93) calc(var(--r) * 2));
+  background: radial-gradient(circle at var(--lx) var(--ly), transparent calc(var(--r) * 0.5), rgb(60 34 8 / 0.38) var(--r), rgb(34 19 5 / 0.82) calc(var(--r) * 2));
   transition: --r 1.3s cubic-bezier(0.3, 0.7, 0.2, 1), opacity 0.5s;
 }
 .night-veil::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at var(--lx) var(--ly), rgb(255 190 80 / 0.26), rgb(246 168 28 / 0.08) calc(var(--r) * 0.9), transparent calc(var(--r) * 1.4));
+  background: radial-gradient(circle at var(--lx) var(--ly), rgb(255 184 70 / 0.3), rgb(246 160 28 / 0.1) calc(var(--r) * 0.9), transparent calc(var(--r) * 1.4));
   mix-blend-mode: screen;
+  animation: flame 3.2s ease-in-out infinite;
 }
 .night-veil[data-state="off"] {
   --r: clamp(130px, 22vmax, 260px);
@@ -270,9 +271,18 @@
   padding: 0.5rem 1rem;
   font-size: 13px;
   color: #ffd57a;
-  background: rgb(5 8 18 / 0.8);
+  background: rgb(34 19 5 / 0.85);
   border: 1px solid rgb(255 213 122 / 0.3);
   animation: hint-in 0.6s ease 0.8s both;
+}
+/* Kerosene-lamp flicker on the pool of light. */
+@keyframes flame {
+  0%, 100% { opacity: 1; }
+  18% { opacity: 0.86; }
+  34% { opacity: 0.97; }
+  52% { opacity: 0.82; }
+  70% { opacity: 1; }
+  86% { opacity: 0.9; }
 }
 @keyframes hint-in {
   from { opacity: 0; translate: -50% 10px; }
@@ -280,5 +290,56 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .night-veil, .night-veil[data-state="on"] { transition: none; }
-  .night-hint { animation: none; }
+  .night-hint, .night-veil::after { animation: none; }
+}
+
+/* ---------- Kerosene lamp (bottom-right, visible only in dusk) ---------------- */
+.lamp {
+  position: fixed;
+  right: clamp(0.75rem, 2vw, 1.75rem);
+  bottom: clamp(0.75rem, 2vw, 1.5rem);
+  z-index: 36;
+  width: clamp(60px, 7vw, 88px);
+  pointer-events: none;
+  transform-origin: 50% 100%;
+}
+.lamp[data-state="off"] {
+  opacity: 1;
+  transform: none;
+  visibility: visible;
+  transition: opacity 0.8s ease 0.5s, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.5s;
+}
+/* Lit: the flame goes out first, then the lamp sinks away. */
+.lamp[data-state="on"] {
+  opacity: 0;
+  transform: translateY(26px) scale(0.7);
+  visibility: hidden;
+  transition: opacity 0.6s ease 0.35s, transform 0.8s ease 0.35s, visibility 0s 1.2s;
+}
+.lamp-snuff, .lamp-flame, .lamp-halo {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+}
+.lamp-snuff { transition: transform 0.3s ease-in, opacity 0.3s; }
+.lamp[data-state="on"] .lamp-snuff { transform: scaleY(0); opacity: 0; }
+.lamp[data-state="on"] .lamp-halo { opacity: 0; transition: opacity 0.4s; }
+.lamp-flame { animation: lamp-flicker 1.7s ease-in-out infinite; }
+.lamp-halo { transform-origin: 50% 50%; animation: lamp-pulse 3.1s ease-in-out infinite; }
+@keyframes lamp-flicker {
+  0%, 100% { transform: scale(1, 1) skewX(0deg); }
+  20% { transform: scale(0.94, 1.08) skewX(2.5deg); }
+  45% { transform: scale(1.04, 0.93) skewX(-2deg); }
+  70% { transform: scale(0.96, 1.06) skewX(1.5deg); }
+}
+@keyframes lamp-pulse {
+  0%, 100% { opacity: 0.85; transform: scale(1); }
+  40% { opacity: 1; transform: scale(1.05); }
+  70% { opacity: 0.78; transform: scale(0.97); }
+}
+@media (max-width: 520px) {
+  .night-hint { bottom: 5.5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lamp-flame, .lamp-halo { animation: none; }
+  .lamp, .lamp[data-state="on"], .lamp[data-state="off"], .lamp-snuff { transition: none; }
 }

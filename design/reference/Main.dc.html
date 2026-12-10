@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>IRDO homepage sample</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#141414}a:hover{color:#8A5200}
+.nl{color:#5E5E5E;text-decoration:none;font-size:15px}.nl:hover{color:#141414}
+.btn{text-decoration:none;display:inline-block;transition:background .2s,color .2s}.btn:hover{background:#8A5200!important;color:#FFFFFF!important}
+.cl{color:#141414;font-weight:500;text-decoration:none;border-bottom:1px solid #141414;padding-bottom:2px}.cl:hover{color:#8A5200;border-color:#8A5200}
+.vr{text-decoration:none;color:#141414}.vr:hover{color:#8A5200}
+.tr{transition:fill .6s,fill-opacity .6s}
+.pb{transition:transform .2s}.vc:hover .pb{transform:scale(1.1)}.vc:hover{color:#8A5200}
+@keyframes pls{0%,100%{opacity:.5}50%{opacity:1}}
+@keyframes twk{0%,100%{opacity:.2}50%{opacity:1}}
+.pl{animation:pls 4s ease-in-out infinite}.tw{animation:twk 3s ease-in-out infinite}
+@media (max-width:720px){.nl{display:none}}
+@media (prefers-reduced-motion:reduce){.pl,.tw{animation:none}}
+</style>
+</helmet>
+<div style="width:100%;font-family:Inter,system-ui,sans-serif;background:#FBFAF7;color:#141414;overflow-x:hidden">
+
+<!-- NAV -->
+<div style="max-width:1200px;margin:0 auto;padding:24px clamp(20px,4vw,32px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justify-content:space-between">
+<a href="#top" style="text-decoration:none;display:flex;align-items:center;gap:12px"><img src="/_blob/97c185de789eb6404adeac622a71eb12" alt="IRDO seal" style="width:40px;height:40px;object-fit:contain;display:block"><span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px;letter-spacing:-0.02em;color:#141414">IRDO</span></a>
+<div style="display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center">
+<a class="nl" href="#story">Story</a><a class="nl" href="#work">Work</a><a class="nl" href="#gallery">Gallery</a><a class="nl" href="#videos">Videos</a><a class="nl" href="#lanterns">Lanterns</a><a class="nl" href="#get-involved">Get involved</a><a class="nl" href="#contact">Contact</a>
+<a class="btn" href="#lanterns" style="background:#141414;color:#FFFFFF;font-weight:500;font-size:15px;padding:11px 20px;border-radius:999px">Buy a lantern</a>
+</div>
+</div>
+
+<!-- HERO -->
+<div id="top" style="max-width:1200px;margin:0 auto;padding:clamp(32px,7vw,72px) clamp(20px,4vw,32px) clamp(56px,9vw,104px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<div style="flex:1 1 440px;min-width:0">
+<div style="font-size:14px;color:#8A5200;font-weight:600;letter-spacing:1.5px;text-transform:uppercase">Neglected to be elected</div>
+<h1 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(40px,7.2vw,72px);line-height:1.02;letter-spacing:-0.03em;margin:24px 0 28px">Replace kerosene lamps with solar light.</h1>
+<p style="font-size:clamp(17px,2.2vw,20px);line-height:1.6;color:#5E5E5E;margin:0 0 12px;max-width:520px">We bring clean light to homes the grid forgot, and teach people to build it themselves, so they can do more good with it.</p>
+<p style="font-size:15px;line-height:1.6;color:#6B6B6B;margin:0 0 36px">Our mission: reaching each dark place with a solar lantern.</p>
+<div style="display:flex;flex-wrap:wrap;gap:20px 28px;align-items:center">
+<a class="btn" href="#lanterns" style="background:#141414;color:#FFFFFF;font-weight:500;padding:16px 30px;border-radius:999px">Buy a lantern</a>
+<a class="cl" href="#get-involved">Donate a lantern</a>
+</div>
+</div>
+<div style="flex:1 1 320px;min-width:0">
+<img src="/_blob/01a9527a0d982fa806f619169f8f2af1" alt="A student writes by the light of a solar lantern at night" style="width:100%;aspect-ratio:5 / 4;object-fit:cover;border-radius:20px;display:block">
+<div style="font-size:13px;color:#6B6B6B;margin-top:12px">Studying by solar light, where kerosene used to be the only choice.</div>
+</div>
+</div>
+
+<!-- IMPACT -->
+<div id="impact" style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,32px);box-sizing:border-box">
+<div style="border-top:1px solid #E4DFD3;padding-top:40px;display:flex;flex-wrap:wrap;gap:32px 24px">
+<div style="flex:1 1 150px"><div style="width:28px;height:3px;background:{{accent}};margin-bottom:16px"></div><div style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(34px,6vw,52px);letter-spacing:-0.02em">{{n1}}</div><div style="color:#5E5E5E;font-size:15px;line-height:1.5;margin-top:6px">homes reached across India and disaster sites abroad</div></div>
+<div style="flex:1 1 150px"><div style="width:28px;height:3px;background:{{accent}};margin-bottom:16px"></div><div style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(34px,6vw,52px);letter-spacing:-0.02em">{{n2}}</div><div style="color:#5E5E5E;font-size:15px;line-height:1.5;margin-top:6px">training workshops in tribal villages</div></div>
+<div style="flex:1 1 150px"><div style="width:28px;height:3px;background:{{accent}};margin-bottom:16px"></div><div style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(34px,6vw,52px);letter-spacing:-0.02em">11</div><div style="color:#5E5E5E;font-size:15px;line-height:1.5;margin-top:6px">lantern models developed</div></div>
+<div style="flex:1 1 150px"><div style="width:28px;height:3px;background:{{accent}};margin-bottom:16px"></div><div style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(34px,6vw,52px);letter-spacing:-0.02em">12</div><div style="color:#5E5E5E;font-size:15px;line-height:1.5;margin-top:6px">NDRF battalions supplied</div></div>
+</div>
+<div style="font-size:13px;color:#6B6B6B;margin-top:28px">Figures from IRDO's profile. To be confirmed and dated before launch.</div>
+</div>
+
+<!-- VISION -->
+<div id="story" style="max-width:1200px;margin:0 auto;padding:clamp(72px,11vw,136px) clamp(20px,4vw,32px) clamp(48px,8vw,80px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:40px 72px">
+<div style="flex:1 1 320px;min-width:0">
+<div style="font-size:14px;color:#8A5200;font-weight:600;letter-spacing:1.5px;text-transform:uppercase">Our vision</div>
+<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(34px,5.4vw,56px);line-height:1.05;letter-spacing:-0.03em;margin:20px 0 16px">Neglected to be elected.</h2>
+<div style="font-size:22px;color:#5E5E5E">दुर्लक्षिले ते लक्षियले</div>
+</div>
+<div style="flex:1.2 1 380px;min-width:0">
+<p style="font-size:19px;line-height:1.7;color:#3A3A3A;margin:0 0 20px">Technology can reach the moon, yet many homes still go without basic power. We make a multipurpose solar lantern that needy families can assemble, maintain and repair themselves after a few training sessions.</p>
+<p style="font-size:19px;line-height:1.7;color:#3A3A3A;margin:0">When people who were overlooked are trained and trusted, they can do more good with that light: for their children, their village and their livelihood.</p>
+</div>
+</div>
+
+<!-- FOUNDER -->
+<div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,32px) clamp(72px,11vw,128px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:40px 56px;align-items:center">
+<div style="flex:1 1 340px;min-width:0">
+<img src="/_blob/f8c18432a80bd66d9a875af67b802790" alt="Women assembling solar lanterns together" style="width:100%;aspect-ratio:4 / 3;object-fit:cover;border-radius:16px;display:block">
+</div>
+<div style="flex:1 1 380px;min-width:0">
+<div style="font-size:14px;color:#8A5200;font-weight:600;letter-spacing:1.5px;text-transform:uppercase">How it began</div>
+<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(28px,4.4vw,40px);line-height:1.1;letter-spacing:-0.02em;margin:18px 0 20px">Light, built by the people who need it.</h2>
+<p style="font-size:18px;line-height:1.7;color:#3A3A3A;margin:0 0 18px">Sachin Dhande, a mechanical engineer, began with eight fellow volunteers from Jnana Prabodhini, making low-cost solar lamps for drought-hit homes in Maharashtra. Then they taught people how to assemble, repair and use them.</p>
+<p style="font-size:18px;line-height:1.7;color:#3A3A3A;margin:0">Today tribal communities and visually impaired people assemble the Bhaskar lantern, so every lantern spreads light and a livelihood.</p>
+</div>
+</div>
+
+<!-- HOW -->
+<div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,32px) 48px;box-sizing:border-box">
+<div style="border-top:1px solid #E4DFD3;display:flex;flex-wrap:wrap;gap:0 48px;padding:32px 0;align-items:baseline"><div style="flex:0 0 56px;font-family:'Space Grotesk',sans-serif;color:#8A5200;font-weight:500">01</div><div style="flex:1 1 140px;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:28px;letter-spacing:-0.01em">Reach</div><div style="flex:3 1 300px;font-size:17px;line-height:1.65;color:#5E5E5E">We go to tribal villages, remote schools and disaster-hit areas where the grid does not reach.</div></div>
+<div style="border-top:1px solid #E4DFD3;display:flex;flex-wrap:wrap;gap:0 48px;padding:32px 0;align-items:baseline"><div style="flex:0 0 56px;font-family:'Space Grotesk',sans-serif;color:#8A5200;font-weight:500">02</div><div style="flex:1 1 140px;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:28px;letter-spacing:-0.01em">Train</div><div style="flex:3 1 300px;font-size:17px;line-height:1.65;color:#5E5E5E">Workshops teach local people to assemble, repair and maintain the lanterns, whatever their schooling or sight.</div></div>
+<div style="border-top:1px solid #E4DFD3;border-bottom:1px solid #E4DFD3;display:flex;flex-wrap:wrap;gap:0 48px;padding:32px 0;align-items:baseline"><div style="flex:0 0 56px;font-family:'Space Grotesk',sans-serif;color:#8A5200;font-weight:500">03</div><div style="flex:1 1 140px;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:28px;letter-spacing:-0.01em">Light</div><div style="flex:3 1 300px;font-size:17px;line-height:1.65;color:#5E5E5E">Families use the lanterns at home, in markets, on farms and on night journeys. Children study after sunset.</div></div>
+</div>
+<div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,32px) clamp(72px,11vw,128px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:10px 28px;font-size:15px;color:#5E5E5E"><span style="color:#141414;font-weight:500">One lantern, many uses:</span><span>Home lighting</span><span>Market stalls</span><span>Night cycling</span><span>Farm work</span><span>Fishing</span><span>Trekking</span><span>Mobile charging</span></div>
+
+<!-- SWITCH ON -->
+<div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,32px);box-sizing:border-box">
+<div style="background:#0B1220;border-radius:28px;padding:clamp(28px,5vw,64px) clamp(16px,4vw,48px);box-sizing:border-box">
+<div style="text-align:center;max-width:620px;margin:0 auto 32px">
+<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(30px,5vw,44px);line-height:1.1;letter-spacing:-0.02em;color:#FFFFFF;margin:0 0 14px">One switch changes an evening.</h2>
+<p style="font-size:17px;line-height:1.6;color:#B8C0D4;margin:0">{{caption}}</p>
+</div>
+<svg viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" style="width:100%;height:clamp(200px,32vw,400px);border-radius:16px;display:block" role="img" aria-label="Illustration of a village that lights up when the lanterns are switched on">
+<rect class="tr" width="1200" height="420" fill="{{skyFill}}"></rect>
+<g fill="#FFFFFF" fill-opacity="0.7"><circle class="tw" cx="120" cy="60" r="2"></circle><circle class="tw" style="animation-delay:1s" cx="300" cy="110" r="1.5"></circle><circle class="tw" style="animation-delay:2s" cx="460" cy="50" r="2"></circle><circle class="tw" style="animation-delay:.5s" cx="690" cy="90" r="1.5"></circle><circle class="tw" style="animation-delay:1.5s" cx="860" cy="45" r="2"></circle><circle class="tw" style="animation-delay:2.5s" cx="1090" cy="100" r="1.5"></circle></g>
+<circle cx="1040" cy="80" r="26" fill="#C9D0E2" fill-opacity="0.8"></circle>
+<g class="tr" fill="#F6A81C" fill-opacity="{{glowOp}}"><circle cx="330" cy="312" r="100"></circle><circle cx="465" cy="312" r="100"></circle><circle cx="600" cy="312" r="100"></circle><circle cx="735" cy="312" r="100"></circle><circle cx="870" cy="312" r="100"></circle></g>
+<path d="M0 340 Q300 310 600 335 T1200 325 V420 H0z" fill="#070B14"></path>
+<g fill="#1F2B4A"><rect x="285" y="285" width="90" height="55"></rect><rect x="420" y="285" width="90" height="55"></rect><rect x="555" y="285" width="90" height="55"></rect><rect x="690" y="285" width="90" height="55"></rect><rect x="825" y="285" width="90" height="55"></rect></g>
+<g fill="#2B3A63"><polygon points="274,285 330,235 386,285"></polygon><polygon points="409,285 465,235 521,285"></polygon><polygon points="544,285 600,235 656,285"></polygon><polygon points="679,285 735,235 791,285"></polygon><polygon points="814,285 870,235 926,285"></polygon></g>
+<g class="tr" fill="{{winFill}}"><rect x="320" y="300" width="20" height="22"></rect><rect x="455" y="300" width="20" height="22"></rect><rect x="590" y="300" width="20" height="22"></rect><rect x="725" y="300" width="20" height="22"></rect><rect x="860" y="300" width="20" height="22"></rect></g>
+</svg>
+<div style="text-align:center;margin-top:28px">
+<button type="button" onClick="{{toggle}}" aria-pressed="{{lit}}" style="min-height:52px;border:0;border-radius:999px;background:{{accent}};color:#141414;font-weight:600;font-size:16px;font-family:Inter,sans-serif;padding:0 32px;cursor:pointer">{{btnLabel}}</button>
+</div>
+</div>
+</div>
+
+<!-- OUR WORK -->
+<div id="work" style="max-width:1200px;margin:0 auto;padding:clamp(72px,11vw,136px) clamp(20px,4vw,32px) clamp(48px,8vw,72px);box-sizing:border-box">
+<div style="font-size:14px;color:#8A5200;font-weight:600;letter-spacing:1.5px;text-transform:uppercase">Our work</div>
+<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(32px,5vw,48px);line-height:1.08;letter-spacing:-0.02em;margin:20px 0 48px">Where the lanterns are working</h2>
+<div style="display:flex;flex-wrap:wrap;gap:40px 32px">
+<div style="flex:1 1 280px;min-width:0">
+<img src="/_blob/5dbc8434627e7c1355a19bb00ba067f9" alt="A woman holds a solar panel and lantern inside her home" style="width:100%;aspect-ratio:4 / 3;object-fit:cover;border-radius:12px;display:block">
+<div style="font-size:13px;color:#8A5200;font-weight:600;margin:20px 0 8px;letter-spacing:1px;text-transform:uppercase">Tribal and remote homes</div>
+<h3 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:26px;letter-spacing:-0.01em;margin:0 0 10px">Homes beyond the grid</h3>
+<p style="margin:0 0 16px;font-size:15px;line-height:1.6;color:#5E5E5E">In hamlets that are hours from a road, families who burned wood at noon just to see indoors now have a Bhaskar lantern.</p>
+<a class="cl" href="https://youtu.be/q7JNpeWC2ac">Watch the story</a>
+</div>
+<div style="flex:1 1 280px;min-width:0">
+<img src="/_blob/56b010f53b9898d143f0e9996ce9f5a6" alt="Children holding glowing solar lanterns" style="width:100%;aspect-ratio:4 / 3;object-fit:cover;border-radius:12px;display:block">
+<div style="font-size:13px;color:#8A5200;font-weight:600;margin:20px 0 8px;letter-spacing:1px;text-transform:uppercase">Schools and students</div>
+<h3 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:26px;letter-spacing:-0.01em;margin:0 0 10px">Learning after dark</h3>
+<p style="margin:0 0 16px;font-size:15px;line-height:1.6;color:#5E5E5E">Children study after sunset, and students in classes 8 and 9 in Jharkhand have assembled the lanterns themselves.</p>
+<a class="cl" href="https://youtu.be/pltiMj627-0">Watch the story</a>
+</div>
+<div style="flex:1 1 280px;min-width:0">
+<img src="/_blob/e11178e51dd650fceca15659b5659650" alt="Visually impaired assemblers preparing lanterns for NDRF battalions" style="width:100%;aspect-ratio:4 / 3;object-fit:cover;border-radius:12px;display:block">
+<div style="font-size:13px;color:#8A5200;font-weight:600;margin:20px 0 8px;letter-spacing:1px;text-transform:uppercase">NDRF and disaster relief</div>
+<h3 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:26px;letter-spacing:-0.01em;margin:0 0 10px">Light when the power fails</h3>
+<p style="margin:0 0 16px;font-size:15px;line-height:1.6;color:#5E5E5E">4,800 Bhaskar lanterns, assembled by visually impaired people, went to 12 NDRF battalions, and another 4,800 in March 2026.</p>
+<a class="cl" href="https://youtu.be/bNheTcZILbU">Watch the story</a>
+</div>
+</div>
+</div>
+
+<!-- FEATURED STORY -->
+<div style="max-width:1200px;margin:0 auto;padding:clamp(24px,5vw,56px) clamp(20px,4vw,32px) clamp(72px,11vw,128px);box-sizing:border-box">
+<div style="border-top:1px solid #E4DFD3;padding-top:clamp(40px,7vw,72px)">
+<div style="font-size:14px;color:#8A5200;font-weight:600;letter-spacing:1.5px;text-transform:uppercase">Featured story</div>
+<p style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(26px,4.4vw,44px);line-height:1.2;letter-spacing:-0.02em;margin:24px 0 28px;max-width:900px">For the family of Padma Shri Rahibai Popere, the Seed Mother, a Bhaskar lantern lights the home.</p>
+<p style="font-size:17px;line-height:1.65;color:#5E5E5E;margin:0 0 24px;max-width:600px">At Kombhalne near Akole, her family shares what the lantern changed. Her granddaughter has also learned to assemble and install home lights and Solar ATM systems.</p>
+<a class="cl" href="https://youtu.be/RWJgnbv2Duk">Watch their story</a>
+</div>
+</div>
+
+<!-- GALLERY -->
+<div id="gallery" style="max-width:1200px;margin:0 auto;padding:clamp(56px,9vw,104px) clamp(20px,4vw,32px) clamp(56px,9vw,96px);box-sizing:border-box">
+<div style="font-size:14px;color:#8A5200;font-weight:600;letter-spacing:1.5px;text-transform:uppercase">Gallery</div>
+<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(32px,5vw,48px);line-height:1.08;letter-spacing:-0.02em;margin:20px 0 16px">See the work, group by group</h2>
+<p style="font-size:18px;line-height:1.6;color:#5E5E5E;margin:0 0 32px;max-width:620px">Choose a group, then tap any photo to look closer.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px">
+<sc-for list="{{gcats}}" as="c" hint-placeholder-count="7">
+<sc-if value="{{c.on}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{c.pick}}" aria-pressed="true" style="min-height:44px;border:1px solid #141414;background:#141414;color:#FFFFFF;border-radius:999px;padding:0 18px;font-size:15px;font-family:Inter,sans-serif;cursor:pointer">{{c.label}} <span style="opacity:0.7">{{c.count}}</span></button></sc-if>
+<sc-if value="{{c.off}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{c.pick}}" aria-pressed="false" style="min-height:44px;border:1px solid #CFC8B6;background:transparent;color:#141414;border-radius:999px;padding:0 18px;font-size:15px;font-family:Inter,sans-serif;cursor:pointer">{{c.label}} <span style="color:#6B6B6B">{{c.count}}</span></button></sc-if>
+</sc-for>
+</div>
+<div style="background:#0B1220;border-radius:20px;overflow:hidden">
+<div style="height:clamp(260px,52vw,560px);display:flex;align-items:center;justify-content:center;background:#0B1220"><img src="{{cur.src}}" alt="{{cur.alt}}" style="max-width:100%;max-height:100%;object-fit:contain;display:block"></div>
+<div style="padding:18px 22px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between">
+<div style="min-width:0"><div style="color:#FFFFFF;font-size:17px;line-height:1.4">{{cur.caption}}</div><div style="color:#B5B5B5;font-size:13px;margin-top:4px">{{cur.group}} · {{pos}} of {{total}}</div></div>
+<div style="display:flex;gap:10px"><button type="button" onClick="{{prev}}" aria-label="Previous photo" style="min-height:44px;border:1px solid #4A4A4A;background:transparent;color:#FFFFFF;border-radius:999px;padding:0 20px;font-size:15px;font-family:Inter,sans-serif;cursor:pointer">← Previous</button><button type="button" onClick="{{next}}" aria-label="Next photo" style="min-height:44px;border:0;background:{{accent}};color:#141414;border-radius:999px;padding:0 22px;font-size:15px;font-weight:600;font-family:Inter,sans-serif;cursor:pointer">Next →</button></div>
+</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px;margin-top:16px">
+<sc-for list="{{thumbs}}" as="t" hint-placeholder-count="8">
+<button type="button" onClick="{{t.pick}}" aria-label="{{t.alt}}" style="padding:0;border:{{t.border}};background:transparent;border-radius:12px;cursor:pointer;display:block"><img src="{{t.src}}" alt="" style="width:100%;aspect-ratio:1 / 1;object-fit:cover;border-radius:9px;display:block"></button>
+</sc-for>
+</div>
+</div>
+
+<!-- VIDEOS -->
+<div id="videos" style="background:#F3EFE4">
+<div style="max-width:1200px;margin:0 auto;padding:clamp(64px,10vw,112px) clamp(20px,4vw,32px);box-sizing:border-box">
+<div style="font-size:14px;color:#8A5200;font-weight:600;letter-spacing:1.5px;text-transform:uppercase">Video library</div>
+<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(32px,5vw,48px);line-height:1.08;letter-spacing:-0.02em;margin:20px 0 16px">Hear it from the people we serve</h2>
+<p style="font-size:18px;line-height:1.6;color:#5E5E5E;margin:0 0 32px;max-width:620px">Stories, training sessions, disaster relief and first-hand voices. Each video opens on YouTube.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin:0 0 32px">
+<sc-for list="{{vcats}}" as="c" hint-placeholder-count="6">
+<sc-if value="{{c.on}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{c.pick}}" aria-pressed="true" style="min-height:44px;border:1px solid #141414;background:#141414;color:#FFFFFF;border-radius:999px;padding:0 18px;font-size:15px;font-family:Inter,sans-serif;cursor:pointer">{{c.label}} <span style="opacity:0.7">{{c.count}}</span></button></sc-if>
+<sc-if value="{{c.off}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{c.pick}}" aria-pressed="false" style="min-height:44px;border:1px solid #BDB59F;background:transparent;color:#141414;border-radius:999px;padding:0 18px;font-size:15px;font-family:Inter,sans-serif;cursor:pointer">{{c.label}} <span style="color:#6B6B6B">{{c.count}}</span></button></sc-if>
+</sc-for>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:28px 24px">
+<sc-for list="{{vshown}}" as="v" hint-placeholder-count="6">
+<a class="vc" href="{{v.url}}" style="text-decoration:none;color:#141414;display:block">
+<div style="background:#0B1220;border-radius:14px;aspect-ratio:16 / 9;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden">
+<div style="position:absolute;top:14px;left:16px;color:#FFD57A;font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase">{{v.tag}}</div>
+<svg class="pb" width="60" height="60" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#F6A81C"></circle><polygon points="26,20 26,44 46,32" fill="#141414"></polygon></svg>
+</div>
+<div style="font-size:17px;line-height:1.4;margin:14px 0 4px;font-weight:500">{{v.title}}</div>
+<div style="font-size:14px;color:#6B6B6B">{{v.meta}}</div>
+</a>
+</sc-for>
+</div>
+<sc-if value="{{vmore}}" hint-placeholder-val="{{ true }}">
+<div style="margin-top:36px"><button type="button" onClick="{{vtoggle}}" style="min-height:48px;border:1px solid #141414;background:transparent;color:#141414;border-radius:999px;padding:0 26px;font-size:16px;font-family:Inter,sans-serif;cursor:pointer">{{vlabel}}</button></div>
+</sc-if>
+</div>
+</div>
+
+<!-- LANTERNS -->
+<div id="lanterns" style="max-width:1200px;margin:0 auto;padding:clamp(72px,11vw,128px) clamp(20px,4vw,32px);box-sizing:border-box">
+<div style="font-size:14px;color:#8A5200;font-weight:600;letter-spacing:1.5px;text-transform:uppercase">The lanterns</div>
+<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(32px,5vw,48px);line-height:1.08;letter-spacing:-0.02em;margin:20px 0 16px">Light weight, rust free, easy to repair</h2>
+<p style="font-size:18px;line-height:1.6;color:#5E5E5E;margin:0 0 48px;max-width:640px">Four models, all made in India. Buying one lantern lights two homes.</p>
+<div style="display:flex;flex-wrap:wrap;gap:32px 24px">
+<div style="flex:1 1 220px;min-width:0">
+<div style="background:#FFFFFF;border-radius:12px;padding:16px;box-sizing:border-box"><img src="/_blob/90530207fdc375306ea85f02fe747469" alt="Arun 2 solar lantern" style="width:100%;aspect-ratio:3 / 4;object-fit:contain;display:block"></div>
+<h3 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:26px;letter-spacing:-0.01em;margin:18px 0 6px">Arun 2</h3>
+<p style="margin:0 0 10px;font-size:15px;line-height:1.5;color:#5E5E5E">Compact stand lamp. On / off.</p>
+<div style="font-weight:500;font-size:16px;margin:0 0 12px">[₹ price] <span style="font-weight:400;font-size:14px;color:#6B6B6B">· [US$ price]</span></div>
+<a class="cl" href="#contact">Order Arun 2</a>
+</div>
+<div style="flex:1 1 220px;min-width:0">
+<div style="background:#FFFFFF;border-radius:12px;padding:16px;box-sizing:border-box"><img src="/_blob/1094d2017effc163179e880fd801d7f7" alt="Ravi 1 solar lantern in green" style="width:100%;aspect-ratio:3 / 4;object-fit:contain;display:block"></div>
+<h3 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:26px;letter-spacing:-0.01em;margin:18px 0 6px">Ravi 1</h3>
+<p style="margin:0 0 10px;font-size:15px;line-height:1.5;color:#5E5E5E">Classic lantern shape. On / off and bright / dim.</p>
+<div style="font-weight:500;font-size:16px;margin:0 0 12px">[₹ price] <span style="font-weight:400;font-size:14px;color:#6B6B6B">· [US$ price]</span></div>
+<a class="cl" href="#contact">Order Ravi 1</a>
+</div>
+<div style="flex:1 1 220px;min-width:0">
+<div style="background:#FFFFFF;border-radius:12px;padding:16px;box-sizing:border-box"><img src="/_blob/051708c49f9ccec413fcb8941562f5a8" alt="Ravi 2 solar lantern in red" style="width:100%;aspect-ratio:3 / 4;object-fit:contain;display:block"></div>
+<h3 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:26px;letter-spacing:-0.01em;margin:18px 0 6px">Ravi 2</h3>
+<p style="margin:0 0 10px;font-size:15px;line-height:1.5;color:#5E5E5E">Glass-style lantern. On / off.</p>
+<div style="font-weight:500;font-size:16px;margin:0 0 12px">[₹ price] <span style="font-weight:400;font-size:14px;color:#6B6B6B">· [US$ price]</span></div>
+<a class="cl" href="#contact">Order Ravi 2</a>
+</div>
+<div style="flex:1 1 220px;min-width:0">
+<div style="background:#FFFFFF;border-radius:12px;padding:16px;box-sizing:border-box;position:relative"><img src="/_blob/9e3697785808910232df45d67d08494e" alt="Bhaskar 2 lantern with its solar panel" style="width:100%;aspect-ratio:3 / 4;object-fit:contain;display:block"></div>
+<h3 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:26px;letter-spacing:-0.01em;margin:18px 0 6px">Bhaskar 2 <span style="font-size:12px;font-weight:600;background:#141414;color:#FFFFFF;border-radius:999px;padding:4px 10px;vertical-align:middle;letter-spacing:0">Most loved</span></h3>
+<p style="margin:0 0 10px;font-size:15px;line-height:1.5;color:#5E5E5E">Assembled by tribal and visually impaired people. Adjustable brightness.</p>
+<div style="font-weight:500;font-size:16px;margin:0 0 12px">[₹ price] <span style="font-weight:400;font-size:14px;color:#6B6B6B">· [US$ price]</span></div>
+<a class="cl" href="#contact">Order Bhaskar 2</a>
+</div>
+</div>
+
+<div style="margin-top:72px;display:flex;flex-wrap:wrap;gap:40px 56px">
+<div style="flex:1.3 1 360px;min-width:0">
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:26px;letter-spacing:-0.01em;margin-bottom:20px">Specifications</div>
+<div style="border-top:1px solid #E4DFD3;padding:14px 0;display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;font-size:15px"><span style="font-weight:500">Power and light</span><span style="color:#5E5E5E">2 W · 8 LEDs · 80–100 lumens</span></div>
+<div style="border-top:1px solid #E4DFD3;padding:14px 0;display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;font-size:15px"><span style="font-weight:500">Back-up time</span><span style="color:#5E5E5E">Bright over 4 hr · dim over 12 hr [confirm]</span></div>
+<div style="border-top:1px solid #E4DFD3;padding:14px 0;display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;font-size:15px"><span style="font-weight:500">Solar panel</span><span style="color:#5E5E5E">3 W (12 cell) or 2.5 W (10 cell)</span></div>
+<div style="border-top:1px solid #E4DFD3;padding:14px 0;display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;font-size:15px"><span style="font-weight:500">Battery</span><span style="color:#5E5E5E">3.7 V Li-ion, 2200 or 2600 mAh, protected</span></div>
+<div style="border-top:1px solid #E4DFD3;padding:14px 0;display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;font-size:15px"><span style="font-weight:500">Charging</span><span style="color:#5E5E5E">6–8 hr by solar · 3–4 hr by mobile charger</span></div>
+<div style="border-top:1px solid #E4DFD3;padding:14px 0;display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;font-size:15px"><span style="font-weight:500">LED life</span><span style="color:#5E5E5E">50,000 hr</span></div>
+<div style="border-top:1px solid #E4DFD3;border-bottom:1px solid #E4DFD3;padding:14px 0;display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;font-size:15px"><span style="font-weight:500">Extras</span><span style="color:#5E5E5E">Mobile charging optional · red charging indicator</span></div>
+<div style="font-size:13px;color:#6B6B6B;margin-top:14px">Specifications may change as the design improves.</div>
+</div>
+<div style="flex:1 1 320px;min-width:0">
+<img src="/_blob/a3edf96a1a771cd0fb8eab77ebd64698" alt="An assembly kit: one solar panel with many lamps laid out" style="width:100%;aspect-ratio:4 / 3;object-fit:cover;border-radius:12px;display:block">
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:22px;margin:18px 0 8px">Assembly kits</div>
+<p style="margin:0 0 14px;font-size:15px;line-height:1.6;color:#5E5E5E">A panel and many lamps in one kit, for training workshops, schools and bulk orders.</p>
+<a class="cl" href="#contact">Ask for a kit quote</a>
+</div>
+</div>
+</div>
+
+<!-- GET INVOLVED -->
+<div id="get-involved" style="background:#F3EFE4">
+<div style="max-width:1200px;margin:0 auto;padding:clamp(72px,11vw,120px) clamp(20px,4vw,32px);box-sizing:border-box">
+<div style="font-size:14px;color:#8A5200;font-weight:600;letter-spacing:1.5px;text-transform:uppercase">Get involved</div>
+<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(32px,5vw,48px);line-height:1.08;letter-spacing:-0.02em;margin:20px 0 48px">Take one step ahead</h2>
+<div style="display:flex;flex-wrap:wrap;gap:40px 40px">
+<div style="flex:1 1 260px;min-width:0;border-top:1px solid #141414;padding-top:24px">
+<div style="font-family:'Space Grotesk',sans-serif;color:#8A5200;font-weight:500;margin-bottom:20px">01</div>
+<h3 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:28px;letter-spacing:-0.01em;margin:0 0 12px">Buy one, light two homes</h3>
+<p style="margin:0 0 24px;font-size:16px;line-height:1.65;color:#5E5E5E">Buying one solar lantern lights two homes. Choose a model for your own use, for a school, or in bulk.</p>
+<a class="cl" href="#lanterns">Shop lanterns</a>
+</div>
+<div style="flex:1 1 260px;min-width:0;border-top:1px solid #141414;padding-top:24px">
+<div style="font-family:'Space Grotesk',sans-serif;color:#8A5200;font-weight:500;margin-bottom:20px">02</div>
+<h3 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:28px;letter-spacing:-0.01em;margin:0 0 12px">Donate a lantern</h3>
+<p style="margin:0 0 8px;font-size:16px;line-height:1.65;color:#5E5E5E">Celebrate a festival by gifting light to a home that has none.</p>
+<p style="margin:0 0 24px;font-size:16px;color:#3A3A3A">दीप दान = श्रेष्ठ दान</p>
+<a class="cl" href="#contact">Donate now</a>
+</div>
+<div style="flex:1 1 260px;min-width:0;border-top:1px solid #141414;padding-top:24px">
+<div style="font-family:'Space Grotesk',sans-serif;color:#8A5200;font-weight:500;margin-bottom:20px">03</div>
+<h3 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:28px;letter-spacing:-0.01em;margin:0 0 12px">Join the mission</h3>
+<p style="margin:0 0 24px;font-size:16px;line-height:1.65;color:#5E5E5E">Support employment generation. CSR teams, NGOs and clubs can sponsor a village or host a training workshop.</p>
+<a class="cl" href="#contact">Talk to us</a>
+</div>
+</div>
+</div>
+</div>
+
+<!-- PARTNERS + TRUST -->
+<div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,32px) clamp(72px,11vw,128px);box-sizing:border-box">
+<div style="border-top:1px solid #E4DFD3;padding-top:48px;display:flex;flex-wrap:wrap;gap:32px 72px">
+<div style="flex:1 1 300px;min-width:0">
+<div style="font-size:14px;color:#6B6B6B;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px">Supported by</div>
+<p style="font-size:18px;line-height:1.8;color:#141414;margin:0 0 32px">Vivekanand Kendra · Jnana Prabodhini · Shardashram Foundation</p>
+<div style="font-size:14px;color:#6B6B6B;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px">Worked with</div>
+<p style="font-size:17px;line-height:1.8;color:#5E5E5E;margin:0">Ramakrishna Mission · BAIF · NDRF battalions · Border Security Force · Rotary clubs · Dassault Systèmes · Sarthee Foundation</p>
+</div>
+<div style="flex:1.2 1 340px;min-width:0">
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(26px,4vw,34px);letter-spacing:-0.02em;margin:0 0 20px">Open books, open doors</div>
+<div style="border-top:1px solid #E4DFD3;padding:16px 0;font-size:16px;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between"><strong style="font-weight:500">Company</strong><span style="color:#5E5E5E">Infinite Research and Development Organisation Pvt Ltd, 2019</span></div>
+<div style="border-top:1px solid #E4DFD3;padding:16px 0;font-size:16px;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between"><strong style="font-weight:500">Recognition</strong><span style="color:#5E5E5E">DIPP-recognised startup · MSME registered</span></div>
+<div style="border-top:1px solid #E4DFD3;padding:16px 0;font-size:16px;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between"><strong style="font-weight:500">Award</strong><span style="color:#5E5E5E"><a class="cl" href="https://si.puneinternationalcentre.org/innovators/mr-sachin-dhande/">Social Innovation, Pune International Centre, 2021</a></span></div>
+<div style="border-top:1px solid #E4DFD3;border-bottom:1px solid #E4DFD3;padding:16px 0;font-size:16px;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between"><strong style="font-weight:500">In the press</strong><span style="color:#5E5E5E"><a class="cl" href="https://thebetterindia.com/420549/bhaskar-solar-lantern-in-indian-villages-green-energy-projects-in-rural-indian-villages/">The Better India</a> · Times of India · Divya Marathi · Sakal</span></div>
+</div>
+</div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" style="background:#141414;color:#FFFFFF">
+<div style="max-width:1200px;margin:0 auto;padding:clamp(64px,10vw,112px) clamp(20px,4vw,32px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:48px 72px">
+<div style="flex:1 1 320px;min-width:0">
+<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(34px,5.5vw,56px);line-height:1.05;letter-spacing:-0.03em;color:#FFFFFF;margin:0 0 24px">Let us light a place together.</h2>
+<p style="font-size:18px;line-height:1.65;color:#B5B5B5;margin:0 0 32px">Tell us who you are and what you have in mind. We reply within [X] working days, from anywhere in the world.</p>
+<div style="color:#B5B5B5;font-size:16px;line-height:1.9">D5/1, Nirmal Township, Sasane Nagar,<br>Kale Padal Road, Hadapsar, Pune 411 028<br>098810 00392 · 083290 27887<br>irdolantern@gmail.com</div>
+</div>
+<div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;flex-direction:column;gap:4px"><label for="n" style="color:#B5B5B5;font-size:13px">Your name</label><input id="n" type="text" style="height:48px;border:0;border-bottom:1px solid #6B6B6B;border-radius:0;background:transparent;color:#FFFFFF;font-size:17px;font-family:Inter,sans-serif;box-sizing:border-box;width:100%;outline:none"></div>
+<div style="display:flex;flex-direction:column;gap:4px"><label for="e" style="color:#B5B5B5;font-size:13px">Email</label><input id="e" type="email" style="height:48px;border:0;border-bottom:1px solid #6B6B6B;border-radius:0;background:transparent;color:#FFFFFF;font-size:17px;font-family:Inter,sans-serif;box-sizing:border-box;width:100%;outline:none"></div>
+<div style="display:flex;flex-direction:column;gap:4px"><label for="r" style="color:#B5B5B5;font-size:13px">I am interested in</label><select id="r" style="height:48px;border:0;border-bottom:1px solid #6B6B6B;border-radius:0;background:#141414;color:#FFFFFF;font-size:17px;font-family:Inter,sans-serif;box-sizing:border-box;width:100%"><option>Buying a lantern</option><option>Donating a lantern</option><option>Partnering as a CSR team or NGO</option><option>Hosting a training workshop</option></select></div>
+<div style="display:flex;flex-direction:column;gap:4px"><label for="m" style="color:#B5B5B5;font-size:13px">Message</label><textarea id="m" rows="3" style="border:0;border-bottom:1px solid #6B6B6B;border-radius:0;background:transparent;color:#FFFFFF;padding:12px 0;font-size:17px;font-family:Inter,sans-serif;box-sizing:border-box;resize:vertical;width:100%;outline:none"></textarea></div>
+<button type="button" style="height:54px;border:0;border-radius:999px;background:{{accent}};color:#141414;font-weight:600;font-size:16px;font-family:Inter,sans-serif;cursor:pointer;margin-top:8px">Send message</button>
+</div>
+</div>
+</div>
+
+<!-- FOOTER -->
+<div style="background:#141414;border-top:1px solid #2E2E2E">
+<div style="max-width:1200px;margin:0 auto;padding:24px clamp(20px,4vw,32px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center;color:#B5B5B5;font-size:14px">
+<div style="display:flex;align-items:center;gap:16px"><img src="/_blob/97c185de789eb6404adeac622a71eb12" alt="IRDO seal" style="height:44px;width:44px;object-fit:contain;background:#FFFFFF;border-radius:8px;padding:4px;display:block"><img src="/_blob/7ebd5fb417dfc4454083b22c9deac17c" alt="Shardashram Foundation logo" style="height:44px;width:44px;object-fit:contain;background:#FFFFFF;border-radius:8px;padding:4px;display:block"><span>© IRDO · Shardashram Foundation · Pune, India</span></div>
+<div>English · हिन्दी · मराठी</div>
+</div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#F6A81C","options":["#F6A81C","#FF8A3D","#7ED6A5","#6EC1FF"]},"$preview":{"width":1360,"height":9700}}'>
+const GCATS = [["all","All"],["homes","Homes"],["training","Training"],["schools","Schools"],["relief","NDRF and relief"],["livelihoods","Livelihoods"],["supporters","Supporters"]];
+const GITEMS = [{"g": "homes", "gl": "Homes", "src": "/_blob/01a9527a0d982fa806f619169f8f2af1", "cap": "A student writes by solar lantern light."}, {"g": "homes", "gl": "Homes", "src": "/_blob/67b83566fbb9b61443927bd11565239a", "cap": "A family cooks by lantern light."}, {"g": "homes", "gl": "Homes", "src": "/_blob/22044c962a086d2e95a1919caaeba2be", "cap": "An evening at home, lit by a lantern."}, {"g": "homes", "gl": "Homes", "src": "/_blob/5dbc8434627e7c1355a19bb00ba067f9", "cap": "A woman holds her panel and lantern at home."}, {"g": "homes", "gl": "Homes", "src": "/_blob/710783ae0655beda7841569ec12bc75d", "cap": "A villager steps out with his lantern."}, {"g": "homes", "gl": "Homes", "src": "/_blob/fad8a860a6cc326c5aef02cef339608a", "cap": "A hilltop hut and its lantern."}, {"g": "training", "gl": "Training", "src": "/_blob/f8c18432a80bd66d9a875af67b802790", "cap": "Women assemble lanterns together."}, {"g": "training", "gl": "Training", "src": "/_blob/f16c90cbc02a59fd41b547df89bf8959", "cap": "An open-air assembly workshop."}, {"g": "training", "gl": "Training", "src": "/_blob/0d2c40acf736ed07a99aa1fafc4c5730", "cap": "A training session in a hall."}, {"g": "training", "gl": "Training", "src": "/_blob/bab9b7a665983829ee6880e0ee9dbe14", "cap": "Assembling lanterns on a stand."}, {"g": "training", "gl": "Training", "src": "/_blob/16dddfc89cc9a5dc3ebc1e3756e5bc7c", "cap": "A group learns with the panel and lamp."}, {"g": "training", "gl": "Training", "src": "/_blob/4872cb76247c8ce314451ed377aa7ef7", "cap": "Fixing a lantern in place in a village shelter."}, {"g": "schools", "gl": "Schools", "src": "/_blob/e24ed1d262f37ff852141d3b8bfe3ff6", "cap": "Children study by lantern light."}, {"g": "schools", "gl": "Schools", "src": "/_blob/d9cd094f7f11ee48931be58f6d56a81a", "cap": "Students with lanterns at their school."}, {"g": "schools", "gl": "Schools", "src": "/_blob/56b010f53b9898d143f0e9996ce9f5a6", "cap": "Children holding glowing lanterns."}, {"g": "relief", "gl": "NDRF and relief", "src": "/_blob/e11178e51dd650fceca15659b5659650", "cap": "Lanterns prepared for NDRF battalions."}, {"g": "relief", "gl": "NDRF and relief", "src": "/_blob/f3680857e03bf86bd33a1da593425e0e", "cap": "The team on the road."}, {"g": "relief", "gl": "NDRF and relief", "src": "/_blob/9a31b80c34053c519024cb61e9774e79", "cap": "Lanterns handed out to villagers."}, {"g": "livelihoods", "gl": "Livelihoods", "src": "/_blob/3cf3041a3ac5a71e26c3f8267b8d3e7d", "cap": "A vegetable seller works late under a lantern."}, {"g": "livelihoods", "gl": "Livelihoods", "src": "/_blob/fc8d23dadec437d8ee500a485c0f633d", "cap": "A stall with a lantern overhead."}, {"g": "livelihoods", "gl": "Livelihoods", "src": "/_blob/436ca32cc08febb9e74b6d182a7393c2", "cap": "Repairing a lamp under its own light."}, {"g": "supporters", "gl": "Supporters", "src": "/_blob/888a6e032d014bf10fb1127c7f9f7918", "cap": "A meeting with supporters."}, {"g": "supporters", "gl": "Supporters", "src": "/_blob/cc392e86c2f5e8cfa397efff16739a93", "cap": "Supporters with a lantern on the table."}, {"g": "supporters", "gl": "Supporters", "src": "/_blob/bbea7d51656208171eeaa8a2c1d3b5a5", "cap": "A handover in the village."}, {"g": "supporters", "gl": "Supporters", "src": "/_blob/f5c028c2f924fa28d8c5f5c49c483936", "cap": "A lantern handed over at a meeting."}];
+const VCATS = [["all","All"],["about","About"],["stories","Stories"],["training","Training"],["relief","Relief"],["voices","Voices"]];
+const VITEMS = [{"c": "about", "t": "About", "title": "About Shardashram Foundation", "meta": "6 minute overview", "url": "https://youtu.be/9b9t7dnHYnc"}, {"c": "stories", "t": "Stories", "title": "Padma Shri Rahibai Popere's family, part 1", "meta": "Kombhalne, near Akole", "url": "https://youtu.be/RWJgnbv2Duk"}, {"c": "stories", "t": "Stories", "title": "Padma Shri Rahibai Popere's family, part 2", "meta": "Kombhalne, near Akole", "url": "https://youtu.be/brNT7MN2fFM"}, {"c": "stories", "t": "Stories", "title": "Padma Shri Rahibai Popere's family, part 3", "meta": "Kombhalne, near Akole", "url": "https://youtu.be/lMsABSkigK8"}, {"c": "stories", "t": "Stories", "title": "A night-time encounter with a tiger, and the lantern that helped", "meta": "Keli Sangavi", "url": "https://youtu.be/24eaa8H-26g"}, {"c": "stories", "t": "Stories", "title": "The fifth generation without light", "meta": "Ambavasti, near Panshet", "url": "https://youtu.be/q7JNpeWC2ac"}, {"c": "stories", "t": "Stories", "title": "Kurmaghar: the first light in a hut", "meta": "Bhamragad, Gadchiroli", "url": "https://youtu.be/2JJZxNq1H5M"}, {"c": "stories", "t": "Stories", "title": "Students assemble lanterns", "meta": "Piriaponch, Jharkhand", "url": "https://youtu.be/pltiMj627-0"}, {"c": "stories", "t": "Stories", "title": "A Solar ATM built in 24 hours, part 1", "meta": "Piriaponch, Jharkhand", "url": "https://youtu.be/N0P-ONSxM3E"}, {"c": "stories", "t": "Stories", "title": "A Solar ATM built in 24 hours, part 2", "meta": "Piriaponch, Jharkhand", "url": "https://youtu.be/7wUMx6qV5jo"}, {"c": "training", "t": "Training", "title": "Rahibai's granddaughter learns assembly and installation", "meta": "Training", "url": "https://youtu.be/ioM3hc5cZP4"}, {"c": "training", "t": "Training", "title": "TRTI training by Shardashram Foundation", "meta": "Rajur, Akole and Pochade, Palghar", "url": "https://youtu.be/Uu4BYeUmEf8"}, {"c": "training", "t": "Training", "title": "TRTI training, short film", "meta": "Rajur, Akole and Pochade, Palghar", "url": "https://youtube.com/shorts/OIL5FW6cfPU"}, {"c": "relief", "t": "Relief", "title": "Visually impaired students assemble lamps for NDRF, part 1", "meta": "Pandemic, 2020", "url": "https://youtu.be/bNheTcZILbU"}, {"c": "relief", "t": "Relief", "title": "Visually impaired students assemble lamps for NDRF, part 2", "meta": "Pandemic, 2020", "url": "https://youtu.be/NS-xRPFJu9s"}, {"c": "relief", "t": "Relief", "title": "After Cyclone Nisarga, lanterns assembled in 3 hours, part 1", "meta": "Bhamburde, near Lonavala", "url": "https://youtu.be/_eCif92EM3Q"}, {"c": "relief", "t": "Relief", "title": "After Cyclone Nisarga, lanterns assembled in 3 hours, part 2", "meta": "Bhamburde, near Lonavala", "url": "https://youtu.be/wYSBkD7KfnE"}, {"c": "voices", "t": "Voices", "title": "Life without electricity", "meta": "Dhabewasti, Kachrewasti", "url": "https://youtu.be/awWsUyubZkk"}, {"c": "voices", "t": "Voices", "title": "A tribal woman shares her view", "meta": "Bhendicha pada, Mokhada", "url": "https://youtu.be/ty2DUJ26Mb8"}, {"c": "voices", "t": "Voices", "title": "A user's experience, short film", "meta": "Mokhada, Palghar", "url": "https://youtube.com/shorts/rZ4iqR-RhMI"}, {"c": "voices", "t": "Voices", "title": "A tribal man shares his experience", "meta": "Tribal village", "url": "https://youtu.be/hRLovVXugMs"}, {"c": "voices", "t": "Voices", "title": "A 150 km journey to bring light to Ambavasti", "meta": "Raigad to Panshet", "url": "https://youtu.be/TGVCoz0BiaM"}];
+class Component extends DCLogic {
+  componentDidMount() {
+    this._t0 = null;
+    this.setState({ p: 0 });
+    const step = (t) => {
+      if (this._t0 === null) this._t0 = t;
+      const k = Math.min(1, (t - this._t0) / 1600);
+      this.setState({ p: 1 - Math.pow(1 - k, 3) });
+      if (k < 1) this._raf = requestAnimationFrame(step);
+    };
+    this._raf = requestAnimationFrame(step);
+  }
+  componentWillUnmount() {
+    if (this._raf) cancelAnimationFrame(this._raf);
+  }
+  renderVals() {
+    const s = this.state || {};
+    const p = s.p === undefined ? 1 : s.p;
+    const lit = !!s.lit;
+    const gcat = s.gcat || 'all';
+    const glist = GITEMS.filter((i) => gcat === 'all' || i.g === gcat);
+    let gidx = s.gidx || 0;
+    if (gidx >= glist.length) gidx = 0;
+    const cur = glist[gidx];
+    const vcat = s.vcat || 'all';
+    const vlist = VITEMS.filter((i) => vcat === 'all' || i.c === vcat);
+    const vall = !!s.vall;
+    const vshown = (vall ? vlist : vlist.slice(0, 6)).map((v) => ({ title: v.title, meta: v.meta, url: v.url, tag: v.t }));
+    return {
+      accent: this.props.accent ?? '#F6A81C',
+      n1: Math.round(40000 * p).toLocaleString('en-US') + '+',
+      n2: Math.round(100 * p).toLocaleString('en-US') + '+',
+      lit: lit,
+      skyFill: lit ? '#16213A' : '#070B14',
+      glowOp: lit ? 0.28 : 0,
+      winFill: lit ? '#FFD57A' : '#2B3A63',
+      btnLabel: lit ? 'Switch the lanterns off' : 'Switch on the lanterns',
+      caption: lit
+        ? 'Same village, same night. Children can study, chores get finished, and families stay together after dark.'
+        : 'This is an evening in a village with no light. Flip the switch to see what a lantern changes.',
+      toggle: () => this.setState({ lit: !(this.state && this.state.lit) }),
+      gcats: GCATS.map(([id, label]) => ({
+        label: label,
+        count: id === 'all' ? GITEMS.length : GITEMS.filter((i) => i.g === id).length,
+        on: gcat === id,
+        off: gcat !== id,
+        pick: () => this.setState({ gcat: id, gidx: 0 })
+      })),
+      cur: { src: cur.src, alt: cur.cap, caption: cur.cap, group: cur.gl },
+      pos: gidx + 1,
+      total: glist.length,
+      prev: () => this.setState({ gidx: (gidx - 1 + glist.length) % glist.length }),
+      next: () => this.setState({ gidx: (gidx + 1) % glist.length }),
+      thumbs: glist.map((it, i) => ({
+        src: it.src,
+        alt: it.cap,
+        border: i === gidx ? '2px solid #141414' : '2px solid transparent',
+        pick: () => this.setState({ gidx: i })
+      })),
+      vcats: VCATS.map(([id, label]) => ({
+        label: label,
+        count: id === 'all' ? VITEMS.length : VITEMS.filter((i) => i.c === id).length,
+        on: vcat === id,
+        off: vcat !== id,
+        pick: () => this.setState({ vcat: id, vall: false })
+      })),
+      vshown: vshown,
+      vmore: vlist.length > 6,
+      vlabel: vall ? 'Show fewer videos' : 'Show all ' + vlist.length + ' videos',
+      vtoggle: () => this.setState({ vall: !(this.state && this.state.vall) })
+    };
+  }
+}
+</script>
+</body>
+</html>

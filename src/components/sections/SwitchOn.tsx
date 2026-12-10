@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { BulbIcon } from "@/components/ui/BulbIcon";
+import { useLantern } from "@/components/ui/LanternMode";
 import { switchOn } from "@/content/site";
 
 const HOUSES = [330, 465, 600, 735, 870];
@@ -13,12 +14,15 @@ const STARS: [number, number, number, number][] = [
   [1090, 100, 1.5, 2.5],
 ];
 
+const FLIES: [number, number, number][] = [[8, 70, 0], [22, 30, 2], [48, 82, 4], [66, 24, 1], [84, 62, 3], [93, 20, 5]];
+
 export function SwitchOn() {
-  const [lit, setLit] = useState(false);
+  const { lit, toggle } = useLantern();
 
   return (
-    <section aria-labelledby="switch-title" className="container-page">
-      <div className="bg-night rounded-[28px] px-4 py-7 sm:px-12 sm:py-16">
+    <section aria-labelledby="switch-title" className="container-page" data-reveal="zoom">
+      <div className="bg-night bg-fireflies rounded-[28px] px-4 py-7 sm:px-12 sm:py-16">
+        {FLIES.map(([l, t, d]) => <i key={l} style={{ left: `${l}%`, top: `${t}%`, animationDelay: `${d}s` }} aria-hidden="true" />)}
         <div className="mx-auto mb-8 max-w-[620px] text-center">
           <h2 id="switch-title" className="h-display text-inverse-ink mb-3.5 text-[clamp(1.875rem,5vw,2.75rem)] leading-[1.1] tracking-[-0.02em]">
             {switchOn.title}
@@ -53,7 +57,8 @@ export function SwitchOn() {
         </svg>
 
         <div className="mt-7 text-center">
-          <button type="button" aria-pressed={lit} onClick={() => setLit((v) => !v)} className="btn btn-accent min-h-[52px] px-8 text-base">
+          <button type="button" aria-pressed={lit} onClick={(e) => toggle(e.currentTarget)} className="btn btn-accent relative z-[60] min-h-[52px] px-8 text-base">
+            <BulbIcon lit={lit} className="mr-2 -ml-1 size-6" />
             {lit ? switchOn.onLabel : switchOn.offLabel}
           </button>
         </div>

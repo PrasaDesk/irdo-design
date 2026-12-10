@@ -3,8 +3,8 @@ import { hero } from "@/content/site";
 
 export function Hero() {
   return (
-    <section id="top" className="container-page grid items-center gap-12 pt-8 pb-14 sm:pt-12 sm:pb-20 lg:grid-cols-2 lg:gap-14 lg:pb-28">
-      <div>
+    <section id="top" className="container-page bg-ambient grid items-center gap-12 pt-8 pb-14 sm:pt-12 sm:pb-20 lg:grid-cols-2 lg:gap-14 lg:pb-28">
+      <div className="hero-in">
         <p className="eyebrow">{hero.eyebrow}</p>
         <h1 className="h-display mt-6 mb-7 text-[clamp(2.5rem,7.2vw,4.5rem)] leading-[1.02] tracking-[-0.03em]">{hero.title}</h1>
         <p className="text-muted mb-3 max-w-[520px] text-[clamp(1.0625rem,2.2vw,1.25rem)] leading-relaxed">{hero.lead}</p>
@@ -14,7 +14,7 @@ export function Hero() {
           <a href="#get-involved" className="link-cta">Donate a lantern</a>
         </div>
       </div>
-      <figure>
+      <figure className="hero-in" style={{ "--rd": "200ms" } as React.CSSProperties}>
         <Img
           name={hero.image}
           alt={hero.imageAlt}

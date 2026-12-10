@@ -6,16 +6,16 @@ export function Lanterns() {
   const { kit } = lanterns;
   return (
     <section id="lanterns" className="container-page defer-render py-[clamp(4.5rem,11vw,8rem)]">
-      <SectionHeading eyebrow={lanterns.eyebrow} title={lanterns.title} lead={lanterns.lead} className="mb-12" />
-      <div className="xs:grid-cols-2 grid grid-cols-1 gap-x-6 gap-y-8 lg:grid-cols-4">
+      <div data-reveal><SectionHeading eyebrow={lanterns.eyebrow} title={lanterns.title} lead={lanterns.lead} className="mb-12" /></div>
+      <div data-reveal-group className="xs:grid-cols-2 grid grid-cols-1 gap-x-6 gap-y-8 lg:grid-cols-4">
         {lanterns.models.map((m) => (
-          <article key={m.name}>
+          <article key={m.name} data-reveal className="hover-lift">
             <div className="bg-surface rounded-card p-4">
               <Img name={m.image} alt={m.alt} sizes="(min-width: 1024px) 260px, (min-width: 480px) 45vw, 90vw" blur={false} className="aspect-[3/4] w-full object-contain" />
             </div>
             <h3 className="font-display mt-[18px] mb-1.5 text-[26px] font-medium tracking-[-0.01em]">
               {m.name}
-              {"badge" in m ? <span className="bg-ink text-inverse-ink ml-2 rounded-pill px-2.5 py-1 align-middle font-sans text-xs font-semibold tracking-normal">{m.badge}</span> : null}
+              {"badge" in m ? <span className="bg-ink text-bg ml-2 rounded-pill px-2.5 py-1 align-middle font-sans text-xs font-semibold tracking-normal">{m.badge}</span> : null}
             </h3>
             <p className="text-muted mb-2.5 text-[15px] leading-normal">{m.text}</p>
             <p className="mb-3 text-base font-medium">
@@ -26,7 +26,7 @@ export function Lanterns() {
         ))}
       </div>
 
-      <div className="mt-[72px] grid gap-x-14 gap-y-10 lg:grid-cols-[1.3fr_1fr]">
+      <div data-reveal className="mt-[72px] grid gap-x-14 gap-y-10 lg:grid-cols-[1.3fr_1fr]">
         <div>
           <h3 className="font-display mb-5 text-[26px] font-medium tracking-[-0.01em]">{lanterns.specsTitle}</h3>
           <dl className="border-line border-b">

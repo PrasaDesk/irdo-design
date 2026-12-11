@@ -343,3 +343,32 @@
   .lamp-flame, .lamp-halo { animation: none; }
   .lamp, .lamp[data-state="on"], .lamp[data-state="off"], .lamp-snuff { transition: none; }
 }
+
+/* ---------- Partner logo marquee ---------- */
+.marquee {
+  display: flex;
+  overflow: hidden;
+  gap: 1rem;
+  padding-block: 14px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+.marquee-track {
+  display: flex;
+  flex: none;
+  gap: 1rem;
+  min-width: 100%;
+  justify-content: space-around;
+  animation: marquee 40s linear infinite;
+}
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+@keyframes marquee {
+  to { transform: translateX(calc(-100% - 1rem)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee { overflow-x: auto; mask-image: none; -webkit-mask-image: none; }
+  .marquee-track { animation: none; }
+  .marquee-track[aria-hidden="true"] { display: none; }
+}

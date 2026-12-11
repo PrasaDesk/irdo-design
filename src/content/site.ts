@@ -209,8 +209,20 @@ export const getInvolved = {
 
 export const partners = {
   supportedBy: "Vivekanand Kendra · Jnana Prabodhini · Shardashram Foundation",
-  workedWith:
-    "Indian Army (56 Rashtriya Rifles) · NDRF battalions · Border Security Force · Ramakrishna Mission · BAIF · Rotary Club of Bombay North · Samajbandh · Sarthee Foundation · Dassault Systèmes",
+  // Logos: drop assets-src/images/partner-<slug>.png (or .jpg/.webp, ideally on a
+  // transparent or white background) and run `npm run assets:images`. Until a logo
+  // exists the tile shows a monogram.
+  workedWith: [
+    { slug: "indian-army", name: "Indian Army", note: "56 Rashtriya Rifles", mark: "IA" },
+    { slug: "ndrf", name: "NDRF", note: "Battalions", mark: "ND" },
+    { slug: "bsf", name: "Border Security Force", mark: "BSF" },
+    { slug: "ramakrishna-mission", name: "Ramakrishna Mission", mark: "RM" },
+    { slug: "baif", name: "BAIF", mark: "BA" },
+    { slug: "rotary-bombay-north", name: "Rotary Club of Bombay North", mark: "RC" },
+    { slug: "samajbandh", name: "Samajbandh", mark: "SB" },
+    { slug: "sarthee-foundation", name: "Sarthee Foundation", mark: "SF" },
+    { slug: "dassault-systemes", name: "Dassault Systèmes", mark: "DS" },
+  ],
   trustTitle: "Open books, open doors",
   trust: [
     { label: "Company", value: "Infinite Research and Development Organisation Pvt Ltd, 2019" },

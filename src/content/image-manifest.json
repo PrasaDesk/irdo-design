@@ -176,6 +176,84 @@
     ],
     "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoQABYAPu1qrU8ppiQiMAgBMB2JZQC7AB5gEOOc3eATbWkAAP7o8WOFfZCTcKXbDc/ZF+nIwh3CqVHaS+tvWIcefXyivo/Eg7pxLePTWZ2UzSr4rgauQNntwAA="
   },
+  "partner-baif": {
+    "hash": "3c5cd6d44c9e",
+    "width": 466,
+    "height": 192,
+    "widths": [
+      320,
+      466
+    ],
+    "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQAAcAA4BaJYwCdAEPhvSGdpAA/vQLrLt+iHbXrLpmJzNDd+SWOnDoYswaVe32u+gAAA=="
+  },
+  "partner-bsf": {
+    "hash": "809d53d7e227",
+    "width": 296,
+    "height": 336,
+    "widths": [
+      296
+    ],
+    "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoQABIAPu1iqU2ppaQiMAgBMB2JaACdMoAC/J3VtezsIGF/oXgA/vOCz80r00hLLYG34z/cIM51hZEp5LVZVFwqFJ1pvOQTE57sY5JeQ2twv4/4BNci8TxrXJWCwNmlbTvRS9oeAAA="
+  },
+  "partner-dassault-systemes": {
+    "hash": "72718ea16f12",
+    "width": 656,
+    "height": 209,
+    "widths": [
+      320,
+      640,
+      656
+    ],
+    "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAQCdASoQAAUAA4BaJYwCdAD0kjGgAP7uOd9GcKnmv+yiKt6QZAAAAAA="
+  },
+  "partner-indian-army": {
+    "hash": "fc26f3f17700",
+    "width": 336,
+    "height": 336,
+    "widths": [
+      320,
+      336
+    ],
+    "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAACwAgCdASoQABAAA4BaJbACdLoAfQADZdoZ/STAeWAA/u5qysNbsJ+cW2WbkQEWFdRoiFkf7XYy1MhXa8DuqlUNaN/JlSp7I8tK/9GmGJFHLq9//iYGONz64PnqbjwbPrg+ep/NBn+xZbD6owAAAA=="
+  },
+  "partner-ndrf": {
+    "hash": "a88118aa471c",
+    "width": 319,
+    "height": 344,
+    "widths": [
+      319
+    ],
+    "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABwBACdASoQABEAPu1iqU2ppaOiMAgBMB2JbACdMoK8AAzQvbpv9s/aKM5uBAD+84K4WYa4bVVutmekSsWUkyw+Pe1V2M6KMhxza/2/idohKw/f9R3XeLRPYl0QZ6r2pxD5cAcNXOULBo9uLAA="
+  },
+  "partner-ramakrishna-mission": {
+    "hash": "569e34cdb61e",
+    "width": 294,
+    "height": 336,
+    "widths": [
+      294
+    ],
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQBACdASoQABIAPu1iqU2ppaOiMAgBMB2JYgCdIL/C4/yatmWfCReUQ7GAAP7zgoAV0gfPQMoiuzG5gGmsN4fvbEj5dnBcmV7ccH29BySAt6k05v11N+kOGMP+/5rPISvjRVo9QRXAAA=="
+  },
+  "partner-rotary-bombay-north": {
+    "hash": "dc057ad54939",
+    "width": 656,
+    "height": 257,
+    "widths": [
+      320,
+      640,
+      656
+    ],
+    "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoQAAYAA4BaJYgC7AEO1PbzQ8AA/vAaXJTR+ITu5Wwq7wmkXBRxQh+J7Dq4gAAA"
+  },
+  "partner-samajbandh": {
+    "hash": "91fca70f3538",
+    "width": 160,
+    "height": 131,
+    "widths": [
+      160
+    ],
+    "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQAA0AA4BaJYgCdH8AGBpcdAAA/vUirEDokJ1Fo+2nc/pzxkqKJg083A9OuxQAKFIw6aq0OwIACTpBGbO9DgAA"
+  },
   "relief-01": {
     "hash": "df0035c85793",
     "width": 1032,

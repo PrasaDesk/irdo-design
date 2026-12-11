@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Noto_Sans_Devanagari, Space_Grotesk } from "next/font/google";
+import { GoogleAnalytics } from "@next/third-parties/google";
 import "./globals.css";
+import { Analytics } from "@/components/ui/Analytics";
 import { LanternMode } from "@/components/ui/LanternMode";
 import { site } from "@/content/site";
 
@@ -9,6 +11,8 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "sw
 const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-space-grotesk", weight: ["500", "700"], display: "swap" });
 const devanagari = Noto_Sans_Devanagari({ subsets: ["devanagari"], variable: "--font-devanagari", display: "swap" });
 
+// Google Analytics 4 measurement ID (G-XXXXXXXXXX). Without it no analytics code is loaded.
+const gaId = process.env.NEXT_PUBLIC_GA_ID;
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const ogImage = `${site.url}/og.jpg`;
 
@@ -63,7 +67,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className="font-sans antialiased">
         <LanternMode>{children}</LanternMode>
+        <Analytics />
       </body>
+      {gaId ? <GoogleAnalytics gaId={gaId} /> : null}
     </html>
   );
 }

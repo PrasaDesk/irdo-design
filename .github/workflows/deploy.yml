@@ -41,6 +41,8 @@ jobs:
         env:
           NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
           NEXT_PUBLIC_SITE_URL: https://${{ env.PAGES_OWNER }}.github.io/${{ github.event.repository.name }}
+          # Set the repository variable GA_MEASUREMENT_ID (Settings > Secrets and variables > Actions > Variables).
+          NEXT_PUBLIC_GA_ID: ${{ vars.GA_MEASUREMENT_ID }}
 
       - uses: actions/upload-pages-artifact@v3
         with:

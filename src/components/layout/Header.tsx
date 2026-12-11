@@ -18,7 +18,7 @@ export function Header() {
           <span className="font-display text-2xl font-bold tracking-tight">{site.name}</span>
         </a>
 
-        <nav aria-label="Primary" className="hidden items-center gap-8 lg:flex">
+        <nav aria-label="Primary" className="hidden items-center gap-[clamp(1rem,2vw,1.75rem)] min-[1240px]:flex">
           {nav.slice(0, -1).map((item) => (
             <a key={item.href} href={item.href} className="text-muted hover:text-ink text-[15px] transition-colors">
               {item.label}
@@ -33,11 +33,11 @@ export function Header() {
           </a>
         </nav>
 
-        <div className="flex items-center gap-2 lg:hidden">
+        <div className="flex items-center gap-2 min-[1240px]:hidden">
         <LanternButton />
         <button
           type="button"
-          className="border-line-strong inline-flex size-11 items-center justify-center rounded-pill border lg:hidden"
+          className="border-line-strong inline-flex size-11 items-center justify-center rounded-pill border min-[1240px]:hidden"
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? "Close menu" : "Open menu"}
@@ -50,7 +50,7 @@ export function Header() {
         </div>
       </div>
 
-      <div id="mobile-menu" hidden={!open} className="border-line border-t lg:hidden">
+      <div id="mobile-menu" hidden={!open} className="border-line bg-bg absolute inset-x-0 top-full border-t shadow-[0_18px_30px_rgb(20_20_20/0.08)] min-[1240px]:hidden">
         <nav aria-label="Mobile" className="container-page flex flex-col py-2">
           {nav.map((item) => (
             <a key={item.href} href={item.href} onClick={close} className="border-line text-ink border-b py-3.5 text-base last:border-0">

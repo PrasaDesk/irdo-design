@@ -17,7 +17,8 @@ const VARIANTS = ["maxresdefault", "sddefault", "hqdefault", "mqdefault"];
 
 let fetched = 0;
 let failed = 0;
-for (const { id } of videos) {
+for (const { id, url } of videos) {
+  if (!url.includes("youtu")) continue; // e.g. Google Drive files have no YouTube poster
   const dest = `assets-src/images/video-${id}.jpg`;
   if (existsSync(dest)) continue;
 

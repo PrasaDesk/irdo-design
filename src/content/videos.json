@@ -8,9 +8,33 @@
     "short": false
   },
   {
+    "id": "L8D4f26RvzU",
+    "category": "about",
+    "title": "Our vision and mission",
+    "meta": "Shardashram Foundation",
+    "url": "https://youtu.be/L8D4f26RvzU",
+    "short": false
+  },
+  {
+    "id": "5BzBqmBrQLs",
+    "category": "jk",
+    "title": "The Army and IRDO bring light to Machhal",
+    "meta": "Machhal Valley, Kupwara",
+    "url": "https://youtu.be/5BzBqmBrQLs",
+    "short": false
+  },
+  {
+    "id": "hRYx48g3J_M",
+    "category": "jk",
+    "title": "Cutting apple losses with the Bhaskar lantern",
+    "meta": "Nagdandi, Anantnag",
+    "url": "https://youtube.com/shorts/hRYx48g3J_M",
+    "short": true
+  },
+  {
     "id": "RWJgnbv2Duk",
     "category": "stories",
-    "title": "Padma Shri Rahibai Popere's family, part 1",
+    "title": "Rahibai Popere's family on life with the lantern",
     "meta": "Kombhalne, near Akole",
     "url": "https://youtu.be/RWJgnbv2Duk",
     "short": false
@@ -18,7 +42,7 @@
   {
     "id": "brNT7MN2fFM",
     "category": "stories",
-    "title": "Padma Shri Rahibai Popere's family, part 2",
+    "title": "Seed Mother Rahibai Popere as a Suryadoot",
     "meta": "Kombhalne, near Akole",
     "url": "https://youtu.be/brNT7MN2fFM",
     "short": false
@@ -26,7 +50,7 @@
   {
     "id": "lMsABSkigK8",
     "category": "stories",
-    "title": "Padma Shri Rahibai Popere's family, part 3",
+    "title": "A 20 W solar home-light system at Rahibai's home",
     "meta": "Kombhalne, near Akole",
     "url": "https://youtu.be/lMsABSkigK8",
     "short": false
@@ -50,7 +74,7 @@
   {
     "id": "2JJZxNq1H5M",
     "category": "stories",
-    "title": "Kurmaghar: the first light in a hut",
+    "title": "Kurmaghar: the bitter truth, and a first light",
     "meta": "Bhamragad, Gadchiroli",
     "url": "https://youtu.be/2JJZxNq1H5M",
     "short": false
@@ -58,7 +82,7 @@
   {
     "id": "pltiMj627-0",
     "category": "stories",
-    "title": "Students assemble lanterns",
+    "title": "Class 8 and 9 students assemble lanterns",
     "meta": "Piriaponch, Jharkhand",
     "url": "https://youtu.be/pltiMj627-0",
     "short": false
@@ -66,7 +90,7 @@
   {
     "id": "N0P-ONSxM3E",
     "category": "stories",
-    "title": "A Solar ATM built in 24 hours, part 1",
+    "title": "Tribal villagers assemble a 50 W Solar ATM",
     "meta": "Piriaponch, Jharkhand",
     "url": "https://youtu.be/N0P-ONSxM3E",
     "short": false
@@ -74,7 +98,7 @@
   {
     "id": "7wUMx6qV5jo",
     "category": "stories",
-    "title": "A Solar ATM built in 24 hours, part 2",
+    "title": "Installing the Solar ATM, with 15 Bhaskar lanterns",
     "meta": "Piriaponch, Jharkhand",
     "url": "https://youtu.be/7wUMx6qV5jo",
     "short": false
@@ -104,6 +128,22 @@
     "short": true
   },
   {
+    "id": "36r3y1Pc4Ao",
+    "category": "training",
+    "title": "How a 100 W Solar ATM works",
+    "meta": "Concept explained",
+    "url": "https://youtu.be/36r3y1Pc4Ao",
+    "short": false
+  },
+  {
+    "id": "1eEINqt3R3dTBD6tbyjGdBHMuJOfFvw3b",
+    "category": "training",
+    "title": "A deaf-blind student assembles a lantern",
+    "meta": "Video on Google Drive",
+    "url": "https://drive.google.com/file/d/1eEINqt3R3dTBD6tbyjGdBHMuJOfFvw3b/view?usp=sharing",
+    "short": false
+  },
+  {
     "id": "bNheTcZILbU",
     "category": "relief",
     "title": "Visually impaired students assemble lamps for NDRF, part 1",
@@ -114,8 +154,8 @@
   {
     "id": "NS-xRPFJu9s",
     "category": "relief",
-    "title": "Visually impaired students assemble lamps for NDRF, part 2",
-    "meta": "Pandemic, 2020",
+    "title": "Singing 'Dev Devharyat Nahi' while assembling for NDRF",
+    "meta": "Visually impaired assemblers, 2020",
     "url": "https://youtu.be/NS-xRPFJu9s",
     "short": false
   },

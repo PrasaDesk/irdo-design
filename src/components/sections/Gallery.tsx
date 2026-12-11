@@ -11,7 +11,6 @@ const label = (id: string) => gallery.categories.find((c) => c.id === id)?.label
 
 export function Gallery() {
   const [cat, setCat] = useState("all");
-  const [index, setIndex] = useState(0);
 
   const list = items.filter((i) => cat === "all" || i.group === cat);
 
@@ -41,7 +40,7 @@ export function Gallery() {
       </div>
 
       <div data-reveal="fade">
-        <Carousel label="Photo gallery" coverflow resetKey={cat} onIndex={setIndex} autoplayMs={6000}>
+        <Carousel label="Photo gallery" coverflow resetKey={cat} autoplayMs={6000}>
           {list.map((it) => (
             <figure key={it.image} className="bg-night w-[min(80vw,600px)] overflow-hidden rounded-panel shadow-[0_24px_60px_-28px_rgb(0_0_0/0.55)]">
               <Img name={it.image} alt={it.caption} sizes="(min-width: 640px) 600px, 80vw" className="aspect-[4/3] w-full object-cover" draggable={false} />
@@ -52,9 +51,6 @@ export function Gallery() {
             </figure>
           ))}
         </Carousel>
-        <p className="text-subtle mt-2 text-center text-sm" aria-live="polite">
-          {Math.min(index, list.length - 1) + 1} of {list.length}
-        </p>
       </div>
     </section>
   );

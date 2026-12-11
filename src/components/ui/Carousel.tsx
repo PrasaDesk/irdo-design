@@ -14,10 +14,12 @@ type Props = {
   resetKey?: string;
   autoplayMs?: number;
   light?: boolean;
+  /** Show the "n / total" text when there are too many slides for dots. */
+  showCount?: boolean;
 };
 
 /** Scroll-snap carousel with arrows, dots, keyboard and optional coverflow. */
-export function Carousel({ children, label, coverflow = false, onIndex, resetKey, autoplayMs = 0, light = false }: Props) {
+export function Carousel({ children, label, coverflow = false, onIndex, resetKey, autoplayMs = 0, light = false, showCount = true }: Props) {
   const track = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(0);
   const paused = useRef(false);
@@ -104,14 +106,22 @@ export function Carousel({ children, label, coverflow = false, onIndex, resetKey
         {children}
       </div>
       <div className="mt-4 flex items-center justify-center gap-5">
-        <button type="button" className={arrow} aria-label="Previous" disabled={active === 0} onClick={() => go(active - 1)}>←</button>
+        <button type="button" className={arrow} aria-label="Previous" disabled={active === 0} onClick={() => go(active - 1)}><Chevron dir="left" /></button>
         <div className="flex max-w-[50%] flex-wrap justify-center gap-1.5" aria-hidden="true">
           {count <= 14 ? children.map((_, i) => (
             <button key={i} type="button" tabIndex={-1} onClick={() => go(i)} className={`h-1.5 rounded-pill transition-all ${i === active ? "bg-accent w-6" : `w-1.5 ${light ? "bg-white/30" : "bg-line-strong"}`}`} />
-          )) : <span className={`text-sm tabular-nums ${light ? "text-white/70" : "text-subtle"}`}>{active + 1} / {count}</span>}
+          )) : showCount ? <span className={`text-sm tabular-nums ${light ? "text-white/70" : "text-subtle"}`}>{active + 1} / {count}</span> : null}
         </div>
-        <button type="button" className={arrow} aria-label="Next" disabled={active === count - 1} onClick={() => go(active + 1)}>→</button>
+        <button type="button" className={arrow} aria-label="Next" disabled={active === count - 1} onClick={() => go(active + 1)}><Chevron dir="right" /></button>
       </div>
     </div>
+  );
+}
+
+function Chevron({ dir }: { dir: "left" | "right" }) {
+  return (
+    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d={dir === "left" ? "M12.5 4.5 7 10l5.5 5.5" : "M7.5 4.5 13 10l-5.5 5.5"} />
+    </svg>
   );
 }

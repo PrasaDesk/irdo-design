@@ -82,6 +82,19 @@
     ],
     "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAQAgCdASoQAAwAA4BaJZACdAEO9B2mOUgAAMtJypuAdNIADHFrXqjwlmavas7/BxS2DOeicPmHIAAA"
   },
+  "kashmir-01": {
+    "hash": "eed199382207",
+    "width": 1400,
+    "height": 1050,
+    "widths": [
+      320,
+      640,
+      960,
+      1280,
+      1400
+    ],
+    "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAQAgCdASoQAAwAA4BaJZQCdAEO0ovn7awgAP55PeQ93LA9iz1pgqDaMJ1B1PJzGwfPTkUtWRq9wWmuQAA="
+  },
   "lantern-arun-2": {
     "hash": "6a18f3597740",
     "width": 139,
@@ -355,6 +368,28 @@
     ],
     "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQAAkAA4BaJZQCdAD5O1oUgAD+9tdPTjSe2Hp9niTmJd8NswgqfqklNy8YbsAA"
   },
+  "video-36r3y1Pc4Ao": {
+    "hash": "bf56e3377153",
+    "width": 640,
+    "height": 360,
+    "widths": [
+      320,
+      640
+    ],
+    "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAkAA4BaJZQAAsaQp1IWMkAA/uXylE4qJqlvov4jcpf/OHl4TwIzb612YiRsgHqelKTEMwAAAA=="
+  },
+  "video-5BzBqmBrQLs": {
+    "hash": "4695b1a966f4",
+    "width": 1280,
+    "height": 720,
+    "widths": [
+      320,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoQAAkAA4BaJQAAW5nwDP5aAAD+3f9J58M5x2+mzKKDWfQL1RB3lBp8Xv+P5HhgaAAAAA=="
+  },
   "video-7wUMx6qV5jo": {
     "hash": "b7c6a8e231e6",
     "width": 1280,
@@ -378,6 +413,18 @@
       1280
     ],
     "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAwAgCdASoQAAkAA4BaJYwCdAD6mwIQ0CjUAADLOKjBa+mswwEVvGXeepX2ZkHdUom1sub59WFYdKOKkGRgAA=="
+  },
+  "video-L8D4f26RvzU": {
+    "hash": "a939878c42cd",
+    "width": 1280,
+    "height": 720,
+    "widths": [
+      320,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAkAA4BaJQBOgBu2hmEHwDEAAP3jkJOrm6JV6Sng+33w4fHXCktazH+TBriU0CWmnbt9Y3vSr3hzGAA="
   },
   "video-N0P-ONSxM3E": {
     "hash": "121667f2f62f",
@@ -490,6 +537,18 @@
       1280
     ],
     "blur": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADQAQCdASoQAAkAA4BaJZwAAp2vDXy0AAD++GnFuywRW0CCjkZScmeaEdYAAA=="
+  },
+  "video-hRYx48g3J_M": {
+    "hash": "713369d2b9a6",
+    "width": 1280,
+    "height": 720,
+    "widths": [
+      320,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAADQAQCdASoQAAkAA4BaJZQCdAD0ijwugAD+94JvOs9DfyS75f8wgAAA"
   },
   "video-ioM3hc5cZP4": {
     "hash": "9c861cc4dd9c",

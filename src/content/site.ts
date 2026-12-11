@@ -25,6 +25,7 @@ export const nav = [
   { href: "#work", label: "Work" },
   { href: "#gallery", label: "Gallery" },
   { href: "#videos", label: "Videos" },
+  { href: "#news", label: "News" },
   { href: "#lanterns", label: "Lanterns" },
   { href: "#get-involved", label: "Get involved" },
   { href: "#contact", label: "Contact" },
@@ -77,7 +78,7 @@ export const steps = [
   { n: "03", title: "Light", text: "Families use the lanterns at home, in markets, on farms and on night journeys. Children study after sunset." },
 ];
 
-export const uses = ["Home lighting", "Market stalls", "Night cycling", "Farm work", "Fishing", "Trekking", "Mobile charging"];
+export const uses = ["Study", "Cooking", "Home lighting", "Street stalls", "Farm work", "Apple orchards", "Night travel", "Fishing", "Mobile charging"];
 
 export const switchOn = {
   title: "One switch changes an evening.",
@@ -136,6 +137,7 @@ export const gallery = {
     { id: "training", label: "Training" },
     { id: "schools", label: "Schools" },
     { id: "relief", label: "NDRF and relief" },
+    { id: "jk", label: "J&K" },
     { id: "livelihoods", label: "Livelihoods" },
     { id: "supporters", label: "Supporters" },
   ],
@@ -144,11 +146,12 @@ export const gallery = {
 export const videos = {
   eyebrow: "Video library",
   title: "Hear it from the people we serve",
-  lead: "Stories, training sessions, disaster relief and first-hand voices. Each video opens on YouTube.",
+  lead: "Stories, training, relief work, Jammu and Kashmir, and first-hand voices. Each video opens in a new tab.",
   initialCount: 6,
   categories: [
     { id: "all", label: "All" },
     { id: "about", label: "About" },
+    { id: "jk", label: "J&K" },
     { id: "stories", label: "Stories" },
     { id: "training", label: "Training" },
     { id: "relief", label: "Relief" },
@@ -207,7 +210,7 @@ export const getInvolved = {
 export const partners = {
   supportedBy: "Vivekanand Kendra · Jnana Prabodhini · Shardashram Foundation",
   workedWith:
-    "Ramakrishna Mission · BAIF · NDRF battalions · Border Security Force · Rotary clubs · Dassault Systèmes · Sarthee Foundation",
+    "Indian Army (56 Rashtriya Rifles) · NDRF battalions · Border Security Force · Ramakrishna Mission · BAIF · Rotary Club of Bombay North · Samajbandh · Sarthee Foundation · Dassault Systèmes",
   trustTitle: "Open books, open doors",
   trust: [
     { label: "Company", value: "Infinite Research and Development Organisation Pvt Ltd, 2019" },
@@ -216,12 +219,13 @@ export const partners = {
       label: "Award",
       value: "Social Innovation, Pune International Centre, 2021",
       href: "https://si.puneinternationalcentre.org/innovators/mr-sachin-dhande/",
+      suffix: " · Appreciated by Padma Shri Girish Prabhune",
     },
     {
       label: "In the press",
-      value: "The Better India",
-      href: "https://thebetterindia.com/420549/bhaskar-solar-lantern-in-indian-villages-green-energy-projects-in-rural-indian-villages/",
-      suffix: " · Times of India · Divya Marathi · Sakal",
+      prefix: "Greater Kashmir · The Better India · Times of India · Divya Marathi · Sakal · ",
+      value: "All coverage",
+      href: "#news",
     },
   ],
 };
@@ -229,10 +233,76 @@ export const partners = {
 export const contact = {
   title: "Let us light a place together.",
   lead: "Tell us who you are and what you have in mind. We reply within [X] working days, from anywhere in the world.",
-  interests: ["Buying a lantern", "Donating a lantern", "Partnering as a CSR team or NGO", "Hosting a training workshop"],
+  interests: ["Buying a lantern", "Donating a lantern", "Partnering as a CSR team or NGO", "Hosting a training workshop", "A media or press enquiry"],
 };
 
 export const footer = {
   copyright: "© IRDO · Shardashram Foundation · Pune, India",
   languages: "English · हिन्दी · मराठी",
+};
+
+export const kashmir = {
+  image: "kashmir-01",
+  imageAlt: "An Indian Army officer presents a cap to members of the IRDO team at a snowy war memorial in Machhal",
+  caption: "Major Atul Anjaney, second-in-command of 56 Rashtriya Rifles, honours the IRDO team at Maratha Ground, Machhal.",
+  eyebrow: "From the field · Jammu and Kashmir",
+  title: "500 lights for the border villages of Machhal",
+  paragraphs: [
+    "Winters in Machhal Valley, Kupwara, are long and the power is unreliable. In November 2026 the Indian Army and the Rotary Club of Bombay North gave 500 solar lights to families here. IRDO trained local students to assemble the lanterns and helped hand them out.",
+    "Further south, apple growers at Nagdandi in Anantnag use the Bhaskar lantern to cut losses at harvest time.",
+  ],
+  stats: [
+    { value: "500", label: "solar lights" },
+    { value: "5", label: "border villages" },
+  ],
+  villages: "Machhal · Dabpal · Katwar · Pushwari · Misri Bhaik",
+  links: [
+    { label: "Watch the Army's film", href: "https://youtu.be/5BzBqmBrQLs", external: true },
+    { label: "Apple orchards in Anantnag", href: "https://youtube.com/shorts/hRYx48g3J_M", external: true },
+    { label: "Read the coverage", href: "#news", external: false },
+  ],
+};
+
+export const lesson = {
+  eyebrow: "How one lesson travels",
+  title: "From a 73-year-old trainer in Pune to a hut in Bhamragad, in five days.",
+  lead: "In Bhamragad, Gadchiroli, women spend their periods in a kurmaghar, a small hut outside the village with no facilities and often no light. With Samajbandh, which teaches these women to make cloth pads, we passed one skill from hand to hand until it reached them.",
+  steps: [
+    { when: "6 Oct 2023 · morning", text: "Madhav Dhande, 73, teaches Sayali to assemble the Bhaskar lantern at Hadapsar, Pune." },
+    { when: "6 Oct 2023 · afternoon", text: "The same day, Sayali teaches Prathamesh at Samajbandh in Ghorpadi, Pune." },
+    { when: "10 Oct 2023 · morning", text: "Prathamesh trains tribal volunteers as trainers, near a kurmaghar in Bhamragad." },
+    { when: "10 Oct 2023 · night", text: "A lantern the women built themselves lights the inside of a kurmaghar for the first time." },
+  ],
+  plan: "The plan that followed: 100 lanterns, assembled by the women, for 100 kurmaghars, caring for at least 500 women.",
+  links: [
+    { label: "Watch the short film", href: "https://youtube.com/shorts/2JJZxNq1H5M" },
+    { label: "Our vision and mission", href: "https://youtu.be/L8D4f26RvzU" },
+  ],
+};
+
+export const news = {
+  eyebrow: "News and media",
+  title: "In the news",
+  lead: "What newspapers, TV channels and others have said about the work. Each item opens in a new tab.",
+  categories: [
+    { id: "all", label: "All" },
+    { id: "jk", label: "Jammu and Kashmir" },
+    { id: "features", label: "Features" },
+    { id: "awards", label: "Awards" },
+  ],
+  media: { title: "Press enquiries", text: "Photos, interviews and field visits. Write to us and we will send what you need." },
+};
+
+export const why = {
+  eyebrow: "Why an IRDO lantern",
+  title: "Built to be fixed, not thrown away",
+  lead: "A lantern that lasts, that local people can repair, and that keeps paying back to the community that uses it.",
+  items: [
+    { title: "One lantern, many jobs", text: "Study, cooking, home light, farm work, street stalls and night travel, all with the same lantern." },
+    { title: "Made in India", text: "Designed in Pune and assembled by local hands, including tribal and visually impaired people." },
+    { title: "Easy to repair", text: "Simple parts that anyone can learn to open, fix and maintain, so the lantern keeps working for years." },
+    { title: "A skill that earns", text: "After training, local people can assemble, sell and repair home lights, street lights and basic solar products." },
+    { title: "More for less", text: "A 3 W panel, a 2200 mAh lithium-ion battery, warranty and service, for less than comparable lamps on the market." },
+    { title: "Your purchase does good", text: "Every lantern you buy supports a small startup and a small NGO bringing light to dark places." },
+  ],
 };

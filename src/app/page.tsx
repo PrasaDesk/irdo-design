@@ -7,6 +7,10 @@ import { Founder } from "@/components/sections/Founder";
 import { Gallery } from "@/components/sections/Gallery";
 import { GetInvolved } from "@/components/sections/GetInvolved";
 import { Hero } from "@/components/sections/Hero";
+import { Kashmir } from "@/components/sections/Kashmir";
+import { Lesson } from "@/components/sections/Lesson";
+import { News } from "@/components/sections/News";
+import { Why } from "@/components/sections/Why";
 import { Impact } from "@/components/sections/Impact";
 import { Lanterns } from "@/components/sections/Lanterns";
 import { Partners } from "@/components/sections/Partners";
@@ -18,6 +22,8 @@ import { Work } from "@/components/sections/Work";
 import { site } from "@/content/site";
 import videoItems from "@/content/videos.json";
 import { getImage, hasImage } from "@/lib/images";
+
+const isYouTube = (url: string) => url.includes("youtu");
 
 const thumbUrl = (id: string) => {
   const name = `video-${id}`;
@@ -54,7 +60,7 @@ const jsonLd = {
       name: v.title,
       description: `${v.title}. ${v.meta}`,
       thumbnailUrl: thumbUrl(v.id),
-      embedUrl: `https://www.youtube.com/embed/${v.id}`,
+      ...(isYouTube(v.url) ? { embedUrl: `https://www.youtube.com/embed/${v.id}` } : {}),
       contentUrl: v.url,
     })),
   ],
@@ -76,8 +82,12 @@ export default function HomePage() {
         <SwitchOn />
         <Work />
         <Featured />
+        <Kashmir />
+        <Lesson />
         <Gallery />
         <Videos />
+        <News />
+        <Why />
         <Lanterns />
         <GetInvolved />
         <Partners />

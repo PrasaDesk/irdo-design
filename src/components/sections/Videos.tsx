@@ -44,12 +44,12 @@ export function Videos() {
       <div data-reveal="fade" className="pb-[clamp(4rem,10vw,7rem)]">
         <Carousel label="Video library" resetKey={cat}>
           {list.map((v) => (
-            <a key={v.id} href={v.url} rel="noopener" className="group text-ink hover:text-brand hover-lift block w-[min(78vw,340px)] no-underline">
+            <a key={v.id} href={v.url} target="_blank" rel="noopener" className="group text-ink hover:text-brand hover-lift block w-[min(78vw,340px)] no-underline">
               <div className="bg-night relative aspect-video overflow-hidden rounded-[14px] shadow-[0_18px_40px_-24px_rgb(0_0_0/0.5)]">
                 {hasImage(`video-${v.id}`) ? (
                   <Img name={`video-${v.id}`} alt="" sizes="340px" className="size-full object-cover transition-transform duration-700 group-hover:scale-105" draggable={false} />
                 ) : (
-                  <div className="from-night to-ink-soft size-full bg-gradient-to-br" aria-hidden="true" />
+                  <div className="from-night to-ink-soft flex size-full items-end bg-gradient-to-br p-4" aria-hidden="true"><span className="font-display text-[19px] leading-tight font-medium text-white">{v.title}</span></div>
                 )}
                 <span className="absolute top-3.5 left-4 rounded-pill bg-black/55 px-2.5 py-1 text-xs font-semibold tracking-[0.08em] text-glow uppercase">
                   {tag(v.category)}
@@ -61,7 +61,7 @@ export function Videos() {
               </div>
               <h3 className="mt-3.5 mb-1 text-[17px] leading-snug font-medium">
                 {v.title}
-                <span className="sr-only"> (opens YouTube{v.short ? ", short film" : ""})</span>
+                <span className="sr-only"> (opens in a new tab{v.short ? ", short film" : ""})</span>
               </h3>
               <p className="text-subtle text-sm">{v.meta}</p>
             </a>

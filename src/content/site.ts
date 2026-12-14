@@ -208,7 +208,13 @@ export const getInvolved = {
 };
 
 export const partners = {
-  supportedBy: "Vivekanand Kendra · Jnana Prabodhini · Shardashram Foundation",
+  // Logo: add assets-src/images/partner-<slug>.png and run `npm run assets:images`
+  // (or set `logo` to an existing image name). Until then a monogram is shown.
+  supportedBy: [
+    { slug: "vivekanand-kendra", name: "Vivekanand Kendra", mark: "VK" },
+    { slug: "jnana-prabodhini", name: "Jnana Prabodhini", mark: "JP" },
+    { slug: "shardashram-foundation", name: "Shardashram Foundation", mark: "SF", logo: "brand-shardashram" },
+  ],
   // Logos: drop assets-src/images/partner-<slug>.png (or .jpg/.webp, ideally on a
   // transparent or white background) and run `npm run assets:images`. Until a logo
   // exists the tile shows a monogram.

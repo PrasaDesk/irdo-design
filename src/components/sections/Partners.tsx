@@ -2,20 +2,22 @@ import { Img } from "@/components/ui/Img";
 import { partners } from "@/content/site";
 import { hasImage } from "@/lib/images";
 
-const split = (s: string) => s.split(" · ");
+// The "Worked with" marquee is hidden for now. Flip to true to show it again.
+const SHOW_WORKED_WITH = false;
 
-function Chips({ items, strong = false }: { items: string[]; strong?: boolean }) {
+type Supporter = (typeof partners.supportedBy)[number];
+
+function SupporterCard({ p }: { p: Supporter }) {
+  const logo = ("logo" in p ? p.logo : undefined) ?? `partner-${p.slug}`;
   return (
-    <ul className="flex flex-wrap gap-2">
-      {items.map((p) => (
-        <li
-          key={p}
-          className={`rounded-pill border px-3.5 py-1.5 text-[15px] leading-snug ${strong ? "border-ink bg-ink text-bg" : "border-line-strong text-ink-soft bg-surface"}`}
-        >
-          {p}
-        </li>
-      ))}
-    </ul>
+    <li className="border-line bg-surface flex items-center gap-4 rounded-xl border px-4 py-3">
+      {hasImage(logo) ? (
+        <Img name={logo} alt="" sizes="56px" blur={false} className="size-14 shrink-0 object-contain" draggable={false} />
+      ) : (
+        <span className="bg-surface-alt text-brand font-display grid size-14 shrink-0 place-items-center rounded-full text-lg font-bold" aria-hidden="true">{p.mark}</span>
+      )}
+      <span className="text-ink text-[15px] leading-tight font-medium">{p.name}</span>
+    </li>
   );
 }
 
@@ -49,7 +51,9 @@ export function Partners() {
           <div className="grid gap-5 lg:grid-cols-[1fr_1.3fr]">
             <div className="bg-surface-alt rounded-2xl p-7 sm:p-9">
               <h2 className="text-subtle mb-4 text-sm font-semibold tracking-[0.1em] uppercase">Supported by</h2>
-              <Chips items={split(partners.supportedBy)} strong />
+              <ul className="grid gap-3">
+                {partners.supportedBy.map((p) => <SupporterCard key={p.slug} p={p} />)}
+              </ul>
             </div>
             <div className="border-line bg-surface rounded-2xl border p-7 sm:p-9">
               <h2 className="font-display mb-6 text-[clamp(1.625rem,3.4vw,2rem)] leading-tight font-medium tracking-[-0.02em]">{partners.trustTitle}</h2>
@@ -76,19 +80,21 @@ export function Partners() {
               </dl>
             </div>
           </div>
-          <h2 className="text-subtle mt-14 mb-5 text-sm font-semibold tracking-[0.1em] uppercase">Worked with</h2>
+          {SHOW_WORKED_WITH && <h2 className="text-subtle mt-14 mb-5 text-sm font-semibold tracking-[0.1em] uppercase">Worked with</h2>}
         </div>
       </div>
 
       {/* Logo marquee: scrolls slowly, pauses on hover or focus, and stays still for reduced motion. */}
-      <div className="marquee" role="region" aria-label="Organisations we have worked with">
-        <ul className="marquee-track">
-          {partners.workedWith.map((p) => <Tile key={p.slug} p={p} />)}
-        </ul>
-        <ul className="marquee-track" aria-hidden="true">
-          {partners.workedWith.map((p) => <Tile key={p.slug} p={p} />)}
-        </ul>
-      </div>
+      {SHOW_WORKED_WITH && (
+        <div className="marquee" role="region" aria-label="Organisations we have worked with">
+          <ul className="marquee-track">
+            {partners.workedWith.map((p) => <Tile key={p.slug} p={p} />)}
+          </ul>
+          <ul className="marquee-track" aria-hidden="true">
+            {partners.workedWith.map((p) => <Tile key={p.slug} p={p} />)}
+          </ul>
+        </div>
+      )}
     </section>
   );
 }

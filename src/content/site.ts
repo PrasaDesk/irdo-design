@@ -10,7 +10,7 @@ export const site = {
   title: "IRDO | Replace kerosene lamps with solar light",
   description:
     "IRDO brings clean solar light to homes the grid forgot and trains tribal and visually impaired communities to assemble Bhaskar solar lanterns themselves.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://prasadesk.github.io/irdo-design",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.irdosolar.com",
   locale: "en_IN",
   email: "irdolantern@gmail.com",
   phones: ["098810 00392", "083290 27887"],

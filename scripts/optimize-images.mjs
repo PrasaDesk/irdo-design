@@ -71,7 +71,12 @@ for (const file of readdirSync(SRC).sort()) {
 
 // Social share card (1200x630) and favicon, derived from existing sources.
 mkdirSync("public", { recursive: true });
-await sharp("assets-src/images/homes-01.jpg").resize(1200, 630, { fit: "cover" }).jpeg({ quality: 82, mozjpeg: true }).toFile("public/og.jpg");
+// The share card is the IRDO seal centred on white (not a photo), so link previews show the brand.
+const seal = await sharp("assets-src/images/brand-irdo-seal.jpg").resize({ height: 460, kernel: "lanczos3" }).toBuffer();
+await sharp({ create: { width: 1200, height: 630, channels: 3, background: "#ffffff" } })
+  .composite([{ input: seal, gravity: "centre" }])
+  .jpeg({ quality: 90, mozjpeg: true })
+  .toFile("public/og.jpg");
 await sharp("assets-src/images/brand-irdo-seal.jpg").resize(256, 256, { fit: "contain", background: "#ffffff" }).png().toFile("public/favicon.png");
 
 writeFileSync(MANIFEST, JSON.stringify(manifest, null, 2) + "\n");

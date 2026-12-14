@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     title: site.title,
     description: site.description,
     url: `${site.url}/`,
-    images: [{ url: ogImage, width: 1200, height: 630, alt: "A student studies by solar lantern light" }],
+    images: [{ url: ogImage, width: 1200, height: 630, alt: "IRDO logo" }],
   },
   twitter: { card: "summary_large_image", title: site.title, description: site.description, images: [ogImage] },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
